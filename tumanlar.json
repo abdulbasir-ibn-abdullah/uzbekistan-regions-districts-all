@@ -1,1800 +1,2248 @@
 {
-  "uzbekistan": {
-    "andijan_region": {
-      "name_uz": "Andijon viloyati",
-      "name_uzk": "Андижон вилояти",
-      "name_ru": "Андижанская область",
-      "name_en": "Andijan Region",
+  "version": "2026-12-05",
+  "source": "SOATO/MHOBT codes: Oʻzbekiston Respublikasi Milliy statistika qoʻmitasi (stat.uz), siat.stat.uz open data https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2404.json (last modified 2026-11-12); ISO 3166-2:UZ",
+  "regions": [
+    {
+      "soato": "1703",
+      "iso": "UZ-AN",
+      "type": "viloyat",
+      "name": {
+        "uz": "Andijon viloyati",
+        "uz_cyrl": "Андижон вилояти",
+        "ru": "Андижанская область",
+        "en": "Andijan Region"
+      },
       "districts": [
         {
-          "name_uz": "Andijon tumani",
-          "name_uzk": "Андижон тумани",
-          "name_ru": "Андижанский район",
-          "name_en": "Andijan District",
-          "lat": 40.8667,
-          "lon": 72.3167
+          "soato": "1703202",
+          "type": "tuman",
+          "name": {
+            "uz": "Oltinkoʻl tumani",
+            "uz_cyrl": "Олтинкўл тумани",
+            "ru": "Алтынкульский район",
+            "en": "Oltinkol District"
+          }
         },
         {
-          "name_uz": "Asaka tumani",
-          "name_uzk": "Асака тумани",
-          "name_ru": "Асакинский район",
-          "name_en": "Asaka District",
-          "lat": 40.6415,
-          "lon": 72.2378
+          "soato": "1703203",
+          "type": "tuman",
+          "name": {
+            "uz": "Andijon tumani",
+            "uz_cyrl": "Андижон тумани",
+            "ru": "Андижанский район",
+            "en": "Andijon District"
+          }
         },
         {
-          "name_uz": "Baliqchi tumani",
-          "name_uzk": "Балиқчи тумани",
-          "name_ru": "Балыкчинский район",
-          "name_en": "Baliqchi District",
-          "lat": 40.9311,
-          "lon": 71.9169
+          "soato": "1703206",
+          "type": "tuman",
+          "name": {
+            "uz": "Baliqchi tumani",
+            "uz_cyrl": "Балиқчи тумани",
+            "ru": "Балыкчинский район",
+            "en": "Baliqchi District"
+          }
         },
         {
-          "name_uz": "Bo'ston tumani",
-          "name_uzk": "Бўстон тумани",
-          "name_ru": "Бустанский район",
-          "name_en": "Boston District",
-          "lat": 40.6936,
-          "lon": 71.9317
+          "soato": "1703209",
+          "type": "tuman",
+          "name": {
+            "uz": "Boʻston tumani",
+            "uz_cyrl": "Бўстон тумани",
+            "ru": "Бустанский район",
+            "en": "Boston District"
+          }
         },
         {
-          "name_uz": "Buloqboshi tumani",
-          "name_uzk": "Булоқбоши тумани",
-          "name_ru": "Булакбашинский район",
-          "name_en": "Buloqboshi District",
-          "lat": 40.6908,
-          "lon": 72.4828
+          "soato": "1703210",
+          "type": "tuman",
+          "name": {
+            "uz": "Buloqboshi tumani",
+            "uz_cyrl": "Булоқбоши тумани",
+            "ru": "Булакбашинский район",
+            "en": "Buloqboshi District"
+          }
         },
         {
-          "name_uz": "Izboskan tumani",
-          "name_uzk": "Избоскан тумани",
-          "name_ru": "Избасканский район",
-          "name_en": "Izboskan District",
-          "lat": 40.9222,
-          "lon": 72.2536
+          "soato": "1703211",
+          "type": "tuman",
+          "name": {
+            "uz": "Jalaquduq tumani",
+            "uz_cyrl": "Жалақудуқ тумани",
+            "ru": "Жалакудукский район",
+            "en": "Jalaquduq District"
+          }
         },
         {
-          "name_uz": "Jalaquduq tumani",
-          "name_uzk": "Жалақудуқ тумани",
-          "name_ru": "Жалакудукский район",
-          "name_en": "Jalaquduq District",
-          "lat": 40.7997,
-          "lon": 72.6394
+          "soato": "1703214",
+          "type": "tuman",
+          "name": {
+            "uz": "Izboskan tumani",
+            "uz_cyrl": "Избоскан тумани",
+            "ru": "Избасканский район",
+            "en": "Izboskan District"
+          }
         },
         {
-          "name_uz": "Marhamat tumani",
-          "name_uzk": "Марҳамат тумани",
-          "name_ru": "Мархаматский район",
-          "name_en": "Marhamat District",
-          "lat": 40.5058,
-          "lon": 72.3325
+          "soato": "1703217",
+          "type": "tuman",
+          "name": {
+            "uz": "Ulugʻnor tumani",
+            "uz_cyrl": "Улуғнор тумани",
+            "ru": "Улугнорский район",
+            "en": "Ulugnor District"
+          }
         },
         {
-          "name_uz": "Oltinko'l tumani",
-          "name_uzk": "Олтинкўл тумани",
-          "name_ru": "Алтынкульский район",
-          "name_en": "Oltinkol District",
-          "lat": 40.7936,
-          "lon": 72.1764
+          "soato": "1703220",
+          "type": "tuman",
+          "name": {
+            "uz": "Qoʻrgʻontepa tumani",
+            "uz_cyrl": "Қўрғонтепа тумани",
+            "ru": "Кургантепинский район",
+            "en": "Qorgontepa District"
+          }
         },
         {
-          "name_uz": "Paxtaobod tumani",
-          "name_uzk": "Пахтаобод тумани",
-          "name_ru": "Пахтаабадский район",
-          "name_en": "Paxtaobod District",
-          "lat": 40.9292,
-          "lon": 72.4908
+          "soato": "1703224",
+          "type": "tuman",
+          "name": {
+            "uz": "Asaka tumani",
+            "uz_cyrl": "Асака тумани",
+            "ru": "Асакинский район",
+            "en": "Asaka District"
+          }
         },
         {
-          "name_uz": "Shahrixon tumani",
-          "name_uzk": "Шаҳрихон тумани",
-          "name_ru": "Шахриханский район",
-          "name_en": "Shahrixon District",
-          "lat": 40.7136,
-          "lon": 72.0528
+          "soato": "1703227",
+          "type": "tuman",
+          "name": {
+            "uz": "Marhamat tumani",
+            "uz_cyrl": "Марҳамат тумани",
+            "ru": "Мархаматский район",
+            "en": "Marhamat District"
+          }
         },
         {
-          "name_uz": "Xonobod shahri",
-          "name_uzk": "Хонобод шаҳри",
-          "name_ru": "город Ханабад",
-          "name_en": "Khanabad City",
-          "lat": 40.8067,
-          "lon": 72.9786
+          "soato": "1703230",
+          "type": "tuman",
+          "name": {
+            "uz": "Shahrixon tumani",
+            "uz_cyrl": "Шаҳрихон тумани",
+            "ru": "Шахриханский район",
+            "en": "Shahrixon District"
+          }
         },
         {
-          "name_uz": "Xo'jaobod tumani",
-          "name_uzk": "Хўжаобод тумани",
-          "name_ru": "Ходжаабадский район",
-          "name_en": "Xojaobod District",
-          "lat": 40.6694,
-          "lon": 72.5694
+          "soato": "1703232",
+          "type": "tuman",
+          "name": {
+            "uz": "Paxtaobod tumani",
+            "uz_cyrl": "Пахтаобод тумани",
+            "ru": "Пахтаабадский район",
+            "en": "Paxtaobod District"
+          }
         },
         {
-          "name_uz": "Ulug'nor tumani",
-          "name_uzk": "Улуғнор тумани",
-          "name_ru": "Улугнорский район",
-          "name_en": "Ulugnor District",
-          "lat": 40.7333,
-          "lon": 71.7167
+          "soato": "1703236",
+          "type": "tuman",
+          "name": {
+            "uz": "Xoʻjaobod tumani",
+            "uz_cyrl": "Хўжаобод тумани",
+            "ru": "Ходжаабадский район",
+            "en": "Xojaobod District"
+          }
         },
         {
-          "name_uz": "Qo'rg'ontepa tumani",
-          "name_uzk": "Қўрғонтепа тумани",
-          "name_ru": "Кургантепинский район",
-          "name_en": "Qorgontepa District",
-          "lat": 40.7356,
-          "lon": 72.7606
+          "soato": "1703401",
+          "type": "shahar",
+          "name": {
+            "uz": "Andijon shahri",
+            "uz_cyrl": "Андижон шаҳри",
+            "ru": "город Андижан",
+            "en": "Andijan City"
+          }
         },
         {
-          "name_uz": "Andijon shahri",
-          "name_uzk": "Андижон шаҳри",
-          "name_ru": "город Андижан",
-          "name_en": "Andijan City",
-          "lat": 40.7821,
-          "lon": 72.3442
+          "soato": "1703408",
+          "type": "shahar",
+          "name": {
+            "uz": "Xonobod shahri",
+            "uz_cyrl": "Хонобод шаҳри",
+            "ru": "город Ханабад",
+            "en": "Xonobod City"
+          }
         }
-      ],
-      "lat": 40.7821,
-      "lon": 72.3442
+      ]
     },
-    "bukhara_region": {
-      "name_uz": "Buxoro viloyati",
-      "name_uzk": "Бухоро вилояти",
-      "name_ru": "Бухарская область",
-      "name_en": "Bukhara Region",
+    {
+      "soato": "1706",
+      "iso": "UZ-BU",
+      "type": "viloyat",
+      "name": {
+        "uz": "Buxoro viloyati",
+        "uz_cyrl": "Бухоро вилояти",
+        "ru": "Бухарская область",
+        "en": "Bukhara Region"
+      },
       "districts": [
         {
-          "name_uz": "Buxoro tumani",
-          "name_uzk": "Бухоро тумани",
-          "name_ru": "Бухарский район",
-          "name_en": "Bukhara District",
-          "lat": 39.7547,
-          "lon": 64.4486
+          "soato": "1706204",
+          "type": "tuman",
+          "name": {
+            "uz": "Olot tumani",
+            "uz_cyrl": "Олот тумани",
+            "ru": "Алатский район",
+            "en": "Olot District"
+          }
         },
         {
-          "name_uz": "G'ijduvon tumani",
-          "name_uzk": "Ғиждувон тумани",
-          "name_ru": "Гиждуванский район",
-          "name_en": "Gijduvon District",
-          "lat": 40.1028,
-          "lon": 64.6781
+          "soato": "1706207",
+          "type": "tuman",
+          "name": {
+            "uz": "Buxoro tumani",
+            "uz_cyrl": "Бухоро тумани",
+            "ru": "Бухарский район",
+            "en": "Buxoro District"
+          }
         },
         {
-          "name_uz": "Jondor tumani",
-          "name_uzk": "Жондор тумани",
-          "name_ru": "Жондорский район",
-          "name_en": "Jondor District",
-          "lat": 39.7397,
-          "lon": 64.1836
+          "soato": "1706212",
+          "type": "tuman",
+          "name": {
+            "uz": "Vobkent tumani",
+            "uz_cyrl": "Вобкент тумани",
+            "ru": "Вобкентский район",
+            "en": "Vobkent District"
+          }
         },
         {
-          "name_uz": "Kogon tumani",
-          "name_uzk": "Когон тумани",
-          "name_ru": "Каганский район",
-          "name_en": "Kogon District",
-          "lat": 39.7214,
-          "lon": 64.55
+          "soato": "1706215",
+          "type": "tuman",
+          "name": {
+            "uz": "Gʻijduvon tumani",
+            "uz_cyrl": "Ғиждувон тумани",
+            "ru": "Гиждуванский район",
+            "en": "Gijduvon District"
+          }
         },
         {
-          "name_uz": "Olot tumani",
-          "name_uzk": "Олот тумани",
-          "name_ru": "Алатский район",
-          "name_en": "Olot District",
-          "lat": 39.4144,
-          "lon": 63.8033
+          "soato": "1706219",
+          "type": "tuman",
+          "name": {
+            "uz": "Kogon tumani",
+            "uz_cyrl": "Когон тумани",
+            "ru": "Каганский район",
+            "en": "Kogon District"
+          }
         },
         {
-          "name_uz": "Peshku tumani",
-          "name_uzk": "Пешку тумани",
-          "name_ru": "Пешкунский район",
-          "name_en": "Peshku District",
-          "lat": 40.05,
-          "lon": 64.1667
+          "soato": "1706230",
+          "type": "tuman",
+          "name": {
+            "uz": "Qorakoʻl tumani",
+            "uz_cyrl": "Қоракўл тумани",
+            "ru": "Каракульский район",
+            "en": "Qorakol District"
+          }
         },
         {
-          "name_uz": "Romitan tumani",
-          "name_uzk": "Ромитан тумани",
-          "name_ru": "Ромитанский район",
-          "name_en": "Romitan District",
-          "lat": 39.9328,
-          "lon": 64.3814
+          "soato": "1706232",
+          "type": "tuman",
+          "name": {
+            "uz": "Qorovulbozor tumani",
+            "uz_cyrl": "Қоровулбозор тумани",
+            "ru": "Караулбазарский район",
+            "en": "Qorovulbozor District"
+          }
         },
         {
-          "name_uz": "Shofirkon tumani",
-          "name_uzk": "Шофиркон тумани",
-          "name_ru": "Шафирканский район",
-          "name_en": "Shofirkon District",
-          "lat": 40.1239,
-          "lon": 64.5022
+          "soato": "1706240",
+          "type": "tuman",
+          "name": {
+            "uz": "Peshku tumani",
+            "uz_cyrl": "Пешку тумани",
+            "ru": "Пешкунский район",
+            "en": "Peshku District"
+          }
         },
         {
-          "name_uz": "Vobkent tumani",
-          "name_uzk": "Вобкент тумани",
-          "name_ru": "Вобкентский район",
-          "name_en": "Vobkent District",
-          "lat": 39.9333,
-          "lon": 64.5186
+          "soato": "1706242",
+          "type": "tuman",
+          "name": {
+            "uz": "Romitan tumani",
+            "uz_cyrl": "Ромитан тумани",
+            "ru": "Ромитанский район",
+            "en": "Romitan District"
+          }
         },
         {
-          "name_uz": "Qorako'l tumani",
-          "name_uzk": "Қоракўл тумани",
-          "name_ru": "Каракульский район",
-          "name_en": "Qorakoʻl District",
-          "lat": 39.5039,
-          "lon": 63.8569
+          "soato": "1706246",
+          "type": "tuman",
+          "name": {
+            "uz": "Jondor tumani",
+            "uz_cyrl": "Жондор тумани",
+            "ru": "Жондорский район",
+            "en": "Jondor District"
+          }
         },
         {
-          "name_uz": "Qorovulbozor tumani",
-          "name_uzk": "Қоровулбозор тумани",
-          "name_ru": "Караулбазарский район",
-          "name_en": "Qorovulbozor District",
-          "lat": 39.4975,
-          "lon": 64.8058
+          "soato": "1706258",
+          "type": "tuman",
+          "name": {
+            "uz": "Shofirkon tumani",
+            "uz_cyrl": "Шофиркон тумани",
+            "ru": "Шафирканский район",
+            "en": "Shofirkon District"
+          }
         },
         {
-          "name_uz": "Buxoro shahri",
-          "name_uzk": "Бухоро шаҳри",
-          "name_ru": "город Бухара",
-          "name_en": "Bukhara City",
-          "lat": 39.7747,
-          "lon": 64.4286
+          "soato": "1706401",
+          "type": "shahar",
+          "name": {
+            "uz": "Buxoro shahri",
+            "uz_cyrl": "Бухоро шаҳри",
+            "ru": "город Бухара",
+            "en": "Bukhara City"
+          }
         },
         {
-          "name_uz": "Kogon shahri",
-          "name_uzk": "Когон шаҳри",
-          "name_ru": "город Каган",
-          "name_en": "Kogon City",
-          "lat": 39.7192,
-          "lon": 64.5239
+          "soato": "1706403",
+          "type": "shahar",
+          "name": {
+            "uz": "Kogon shahri",
+            "uz_cyrl": "Когон шаҳри",
+            "ru": "город Каган",
+            "en": "Kogon City"
+          }
         }
-      ],
-      "lat": 39.7747,
-      "lon": 64.4286
+      ]
     },
-    "fergana_region": {
-      "name_uz": "Farg'ona viloyati",
-      "name_uzk": "Фарғона вилояти",
-      "name_ru": "Ферганская область",
-      "name_en": "Fergana Region",
+    {
+      "soato": "1708",
+      "iso": "UZ-JI",
+      "type": "viloyat",
+      "name": {
+        "uz": "Jizzax viloyati",
+        "uz_cyrl": "Жиззах вилояти",
+        "ru": "Джизакская область",
+        "en": "Jizzakh Region"
+      },
       "districts": [
         {
-          "name_uz": "Bag'dod tumani",
-          "name_uzk": "Бағдод тумани",
-          "name_ru": "Багдадский район",
-          "name_en": "Bagdod District",
-          "lat": 40.505,
-          "lon": 71.2225
+          "soato": "1708201",
+          "type": "tuman",
+          "name": {
+            "uz": "Arnasoy tumani",
+            "uz_cyrl": "Арнасой тумани",
+            "ru": "Арнасайский район",
+            "en": "Arnasoy District"
+          }
         },
         {
-          "name_uz": "Besharik tumani",
-          "name_uzk": "Бешариқ тумани",
-          "name_ru": "Бешарыкский район",
-          "name_en": "Besharik District",
-          "lat": 40.4356,
-          "lon": 70.6111
+          "soato": "1708204",
+          "type": "tuman",
+          "name": {
+            "uz": "Baxmal tumani",
+            "uz_cyrl": "Бахмал тумани",
+            "ru": "Бахмальский район",
+            "en": "Baxmal District"
+          }
         },
         {
-          "name_uz": "Buvayda tumani",
-          "name_uzk": "Бувайда тумани",
-          "name_ru": "Бувайдинский район",
-          "name_en": "Buvayda District",
-          "lat": 40.5892,
-          "lon": 71.0169
+          "soato": "1708209",
+          "type": "tuman",
+          "name": {
+            "uz": "Gʻallaorol tumani",
+            "uz_cyrl": "Ғаллаорол тумани",
+            "ru": "Галляаральский район",
+            "en": "Gallaorol District"
+          }
         },
         {
-          "name_uz": "Dang'ara tumani",
-          "name_uzk": "Данғара тумани",
-          "name_ru": "Дангаринский район",
-          "name_en": "Dangʻara District",
-          "lat": 40.5794,
-          "lon": 70.9161
+          "soato": "1708212",
+          "type": "tuman",
+          "name": {
+            "uz": "Sharof Rashidov tumani",
+            "uz_cyrl": "Шароф Рашидов тумани",
+            "ru": "Шараф-Рашидовский район",
+            "en": "Sharof Rashidov District"
+          }
         },
         {
-          "name_uz": "Farg'ona tumani",
-          "name_uzk": "Фарғона тумани",
-          "name_ru": "Ферганский район",
-          "name_en": "Fergana District",
-          "lat": 40.245,
-          "lon": 71.7431
+          "soato": "1708215",
+          "type": "tuman",
+          "name": {
+            "uz": "Doʻstlik tumani",
+            "uz_cyrl": "Дўстлик тумани",
+            "ru": "Дустликский район",
+            "en": "Dostlik District"
+          }
         },
         {
-          "name_uz": "Furqat tumani",
-          "name_uzk": "Фурқат тумани",
-          "name_ru": "Фуркатский район",
-          "name_en": "Furqat District",
-          "lat": 40.4136,
-          "lon": 70.7658
+          "soato": "1708218",
+          "type": "tuman",
+          "name": {
+            "uz": "Zomin tumani",
+            "uz_cyrl": "Зомин тумани",
+            "ru": "Зааминский район",
+            "en": "Zomin District"
+          }
         },
         {
-          "name_uz": "Quva tumani",
-          "name_uzk": "Қува тумани",
-          "name_ru": "Кувинский район",
-          "name_en": "Quva District",
-          "lat": 40.5225,
-          "lon": 72.1525
+          "soato": "1708220",
+          "type": "tuman",
+          "name": {
+            "uz": "Zarbdor tumani",
+            "uz_cyrl": "Зарбдор тумани",
+            "ru": "Зарбдорский район",
+            "en": "Zarbdor District"
+          }
         },
         {
-          "name_uz": "Rishton tumani",
-          "name_uzk": "Риштон тумани",
-          "name_ru": "Риштанский район",
-          "name_en": "Rishton District",
-          "lat": 40.3564,
-          "lon": 71.2828
+          "soato": "1708223",
+          "type": "tuman",
+          "name": {
+            "uz": "Mirzachoʻl tumani",
+            "uz_cyrl": "Мирзачўл тумани",
+            "ru": "Мирзачульский район",
+            "en": "Mirzachol District"
+          }
         },
         {
-          "name_uz": "So'x tumani",
-          "name_uzk": "Сўх тумани",
-          "name_ru": "Сохский район",
-          "name_en": "Soʻx District",
-          "lat": 39.9536,
-          "lon": 71.1278
+          "soato": "1708225",
+          "type": "tuman",
+          "name": {
+            "uz": "Zafarobod tumani",
+            "uz_cyrl": "Зафаробод тумани",
+            "ru": "Зафарабадский район",
+            "en": "Zafarobod District"
+          }
         },
         {
-          "name_uz": "Toshloq tumani",
-          "name_uzk": "Тошлоқ тумани",
-          "name_ru": "Ташлакский район",
-          "name_en": "Toshloq District",
-          "lat": 40.5244,
-          "lon": 71.8317
+          "soato": "1708228",
+          "type": "tuman",
+          "name": {
+            "uz": "Paxtakor tumani",
+            "uz_cyrl": "Пахтакор тумани",
+            "ru": "Пахтакорский район",
+            "en": "Paxtakor District"
+          }
         },
         {
-          "name_uz": "Uchko'prik tumani",
-          "name_uzk": "Учкўприк тумани",
-          "name_ru": "Учкуприкский район",
-          "name_en": "Uchkoʻprik District",
-          "lat": 40.5367,
-          "lon": 71.0711
+          "soato": "1708235",
+          "type": "tuman",
+          "name": {
+            "uz": "Forish tumani",
+            "uz_cyrl": "Фориш тумани",
+            "ru": "Форишский район",
+            "en": "Forish District"
+          }
         },
         {
-          "name_uz": "O'zbekiston tumani",
-          "name_uzk": "Ўзбекистон тумани",
-          "name_ru": "Узбекистанский район",
-          "name_en": "Oʻzbekiston District",
-          "lat": 40.3253,
-          "lon": 70.9858
+          "soato": "1708237",
+          "type": "tuman",
+          "name": {
+            "uz": "Yangiobod tumani",
+            "uz_cyrl": "Янгиобод тумани",
+            "ru": "Янгиабадский район",
+            "en": "Yangiobod District"
+          }
         },
         {
-          "name_uz": "Yozyovon tumani",
-          "name_uzk": "Ёзёвон тумани",
-          "name_ru": "Язъяванский район",
-          "name_en": "Yozyovon District",
-          "lat": 40.6558,
-          "lon": 71.6372
-        },
-        {
-          "name_uz": "Oltiariq tumani",
-          "name_uzk": "Олтиариқ тумани",
-          "name_ru": "Алтыарыкский район",
-          "name_en": "Oltiariq District",
-          "lat": 40.3953,
-          "lon": 71.4744
-        },
-        {
-          "name_uz": "Qo'shtepa tumani",
-          "name_uzk": "Қўштепа тумани",
-          "name_ru": "Кушчинский район",
-          "name_en": "Qo'shtepa District",
-          "lat": 40.2698,
-          "lon": 71.9071
-        },
-        {
-          "name_uz": "Quvasoy shahri",
-          "name_uzk": "Қувасой шаҳри",
-          "name_ru": "город Кувасай",
-          "name_en": "Quvasoy City",
-          "lat": 40.3061,
-          "lon": 71.9725
-        },
-        {
-          "name_uz": "Marg'ilon shahri",
-          "name_uzk": "Марғилон шаҳри",
-          "name_ru": "город Маргилан",
-          "name_en": "Margʻilon City",
-          "lat": 40.4719,
-          "lon": 71.7275
-        },
-        {
-          "name_uz": "Qo'qon shahri",
-          "name_uzk": "Қўқон шаҳри",
-          "name_ru": "город Коканд",
-          "name_en": "Qoʻqon City",
-          "lat": 40.5286,
-          "lon": 70.9425
-        },
-        {
-          "name_uz": "Farg'ona shahri",
-          "name_uzk": "Фарғона шаҳри",
-          "name_ru": "город Фергана",
-          "name_en": "Fergana City",
-          "lat": 40.3864,
-          "lon": 71.7864
+          "soato": "1708401",
+          "type": "shahar",
+          "name": {
+            "uz": "Jizzax shahri",
+            "uz_cyrl": "Жиззах шаҳри",
+            "ru": "город Джизак",
+            "en": "Jizzakh City"
+          }
         }
-      ],
-      "lat": 40.3864,
-      "lon": 71.7864
+      ]
     },
-    "jizzakh_region": {
-      "name_uz": "Jizzax viloyati",
-      "name_uzk": "Жиззах вилояти",
-      "name_ru": "Джизакская область",
-      "name_en": "Jizzakh Region",
+    {
+      "soato": "1710",
+      "iso": "UZ-QA",
+      "type": "viloyat",
+      "name": {
+        "uz": "Qashqadaryo viloyati",
+        "uz_cyrl": "Қашқадарё вилояти",
+        "ru": "Кашкадарьинская область",
+        "en": "Kashkadarya Region"
+      },
       "districts": [
         {
-          "name_uz": "Arnasoy tumani",
-          "name_uzk": "Арнасой тумани",
-          "name_ru": "Арнасайский район",
-          "name_en": "Arnasoy District",
-          "lat": 40.505,
-          "lon": 67.8058
+          "soato": "1710207",
+          "type": "tuman",
+          "name": {
+            "uz": "Gʻuzor tumani",
+            "uz_cyrl": "Ғузор тумани",
+            "ru": "Гузарский район",
+            "en": "Guzor District"
+          }
         },
         {
-          "name_uz": "Baxmal tumani",
-          "name_uzk": "Бахмал тумани",
-          "name_ru": "Бахмальский район",
-          "name_en": "Baxmal District",
-          "lat": 39.8183,
-          "lon": 67.5022
+          "soato": "1710212",
+          "type": "tuman",
+          "name": {
+            "uz": "Dehqonobod tumani",
+            "uz_cyrl": "Деҳқонобод тумани",
+            "ru": "Дехканабадский район",
+            "en": "Dehqonobod District"
+          }
         },
         {
-          "name_uz": "Do'stlik tumani",
-          "name_uzk": "Дўстлик тумани",
-          "name_ru": "Дустликский район",
-          "name_en": "Doʻstlik District",
-          "lat": 40.5239,
-          "lon": 68.0356
+          "soato": "1710220",
+          "type": "tuman",
+          "name": {
+            "uz": "Qamashi tumani",
+            "uz_cyrl": "Қамаши тумани",
+            "ru": "Камашинский район",
+            "en": "Qamashi District"
+          }
         },
         {
-          "name_uz": "Forish tumani",
-          "name_uzk": "Фориш тумани",
-          "name_ru": "Форишский район",
-          "name_en": "Forish District",
-          "lat": 40.5647,
-          "lon": 66.9406
+          "soato": "1710224",
+          "type": "tuman",
+          "name": {
+            "uz": "Qarshi tumani",
+            "uz_cyrl": "Қарши тумани",
+            "ru": "Каршинский район",
+            "en": "Qarshi District"
+          }
         },
         {
-          "name_uz": "G'allaorol tumani",
-          "name_uzk": "Ғаллаорол тумани",
-          "name_ru": "Галляаральский район",
-          "name_en": "Gʻallaorol District",
-          "lat": 39.9983,
-          "lon": 67.5858
+          "soato": "1710229",
+          "type": "tuman",
+          "name": {
+            "uz": "Koson tumani",
+            "uz_cyrl": "Косон тумани",
+            "ru": "Касанский район",
+            "en": "Koson District"
+          }
         },
         {
-          "name_uz": "Sharof Rashidov tumani",
-          "name_uzk": "Шароф Рашидов тумани",
-          "name_ru": "Шараф-Рашидовский район",
-          "name_en": "Sharof Rashidov District",
-          "lat": 40.05,
-          "lon": 67.85
+          "soato": "1710232",
+          "type": "tuman",
+          "name": {
+            "uz": "Kitob tumani",
+            "uz_cyrl": "Китоб тумани",
+            "ru": "Китабский район",
+            "en": "Kitob District"
+          }
         },
         {
-          "name_uz": "Mirzacho'l tumani",
-          "name_uzk": "Мирзачўл тумани",
-          "name_ru": "Мирзачульский район",
-          "name_en": "Mirzachoʻl District",
-          "lat": 40.7164,
-          "lon": 67.6644
+          "soato": "1710233",
+          "type": "tuman",
+          "name": {
+            "uz": "Mirishkor tumani",
+            "uz_cyrl": "Миришкор тумани",
+            "ru": "Миришкорский район",
+            "en": "Mirishkor District"
+          }
         },
         {
-          "name_uz": "Paxtakor tumani",
-          "name_uzk": "Пахтакор тумани",
-          "name_ru": "Пахтакорский район",
-          "name_en": "Paxtakor District",
-          "lat": 40.3161,
-          "lon": 67.9542
+          "soato": "1710234",
+          "type": "tuman",
+          "name": {
+            "uz": "Muborak tumani",
+            "uz_cyrl": "Муборак тумани",
+            "ru": "Мубарекский район",
+            "en": "Muborak District"
+          }
         },
         {
-          "name_uz": "Yangiobod tumani",
-          "name_uzk": "Янгиобод тумани",
-          "name_ru": "Янгиабадский район",
-          "name_en": "Yangiobod District",
-          "lat": 40.1167,
-          "lon": 68.4333
+          "soato": "1710235",
+          "type": "tuman",
+          "name": {
+            "uz": "Nishon tumani",
+            "uz_cyrl": "Нишон тумани",
+            "ru": "Нишанский район",
+            "en": "Nishon District"
+          }
         },
         {
-          "name_uz": "Zafarobod tumani",
-          "name_uzk": "Зафаробод тумани",
-          "name_ru": "Зафарабадский район",
-          "name_en": "Zafarobod District",
-          "lat": 40.1814,
-          "lon": 67.6436
+          "soato": "1710237",
+          "type": "tuman",
+          "name": {
+            "uz": "Kasbi tumani",
+            "uz_cyrl": "Касби тумани",
+            "ru": "Касбинский район",
+            "en": "Kasbi District"
+          }
         },
         {
-          "name_uz": "Zarbdor tumani",
-          "name_uzk": "Зарбдор тумани",
-          "name_ru": "Зарбдорский район",
-          "name_en": "Zarbdor District",
-          "lat": 40.1322,
-          "lon": 68.1756
+          "soato": "1710240",
+          "type": "tuman",
+          "name": {
+            "uz": "Koʻkdala tumani",
+            "uz_cyrl": "Кўкдала тумани",
+            "ru": "Кукдалинский район",
+            "en": "Kokdala District"
+          }
         },
         {
-          "name_uz": "Zomin tumani",
-          "name_uzk": "Зомин тумани",
-          "name_ru": "Зааминский район",
-          "name_en": "Zomin District",
-          "lat": 39.9619,
-          "lon": 68.3958
+          "soato": "1710242",
+          "type": "tuman",
+          "name": {
+            "uz": "Chiroqchi tumani",
+            "uz_cyrl": "Чироқчи тумани",
+            "ru": "Чиракчинский район",
+            "en": "Chiroqchi District"
+          }
         },
         {
-          "name_uz": "Jizzax shahri",
-          "name_uzk": "Жиззах шаҳри",
-          "name_ru": "город Джизак",
-          "name_en": "Jizzakh City",
-          "lat": 40.1158,
-          "lon": 67.8422
+          "soato": "1710245",
+          "type": "tuman",
+          "name": {
+            "uz": "Shahrisabz tumani",
+            "uz_cyrl": "Шаҳрисабз тумани",
+            "ru": "Шахрисабзский район",
+            "en": "Shahrisabz District"
+          }
+        },
+        {
+          "soato": "1710250",
+          "type": "tuman",
+          "name": {
+            "uz": "Yakkabogʻ tumani",
+            "uz_cyrl": "Яккабоғ тумани",
+            "ru": "Яккабагский район",
+            "en": "Yakkabog District"
+          }
+        },
+        {
+          "soato": "1710401",
+          "type": "shahar",
+          "name": {
+            "uz": "Qarshi shahri",
+            "uz_cyrl": "Қарши шаҳри",
+            "ru": "город Карши",
+            "en": "Karshi City"
+          }
+        },
+        {
+          "soato": "1710405",
+          "type": "shahar",
+          "name": {
+            "uz": "Shahrisabz shahri",
+            "uz_cyrl": "Шаҳрисабз шаҳри",
+            "ru": "город Шахрисабз",
+            "en": "Shahrisabz City"
+          }
         }
-      ],
-      "lat": 40.1158,
-      "lon": 67.8422
+      ]
     },
-    "khorezm_region": {
-      "name_uz": "Xorazm viloyati",
-      "name_uzk": "Хоразм вилояти",
-      "name_ru": "Хорезмская область",
-      "name_en": "Khorezm Region",
+    {
+      "soato": "1712",
+      "iso": "UZ-NW",
+      "type": "viloyat",
+      "name": {
+        "uz": "Navoiy viloyati",
+        "uz_cyrl": "Навоий вилояти",
+        "ru": "Навоийская область",
+        "en": "Navoiy Region"
+      },
       "districts": [
         {
-          "name_uz": "Bog'ot tumani",
-          "name_uzk": "Боғот тумани",
-          "name_ru": "Багатский район",
-          "name_en": "Bogʻot District",
-          "lat": 41.3486,
-          "lon": 60.8164
+          "soato": "1712211",
+          "type": "tuman",
+          "name": {
+            "uz": "Konimex tumani",
+            "uz_cyrl": "Конимех тумани",
+            "ru": "Канимехский район",
+            "en": "Konimex District"
+          }
         },
         {
-          "name_uz": "Gurlan tumani",
-          "name_uzk": "Гурлан тумани",
-          "name_ru": "Гурленский район",
-          "name_en": "Gurlan District",
-          "lat": 41.8333,
-          "lon": 60.5833
+          "soato": "1712216",
+          "type": "tuman",
+          "name": {
+            "uz": "Qiziltepa tumani",
+            "uz_cyrl": "Қизилтепа тумани",
+            "ru": "Кызылтепинский район",
+            "en": "Qiziltepa District"
+          }
         },
         {
-          "name_uz": "Xazorasp tumani",
-          "name_uzk": "Хазорасп тумани",
-          "name_ru": "Хазараспский район",
-          "name_en": "Xazorasp District",
-          "lat": 41.3175,
-          "lon": 61.0847
+          "soato": "1712230",
+          "type": "tuman",
+          "name": {
+            "uz": "Navbahor tumani",
+            "uz_cyrl": "Навбаҳор тумани",
+            "ru": "Навбахорский район",
+            "en": "Navbahor District"
+          }
         },
         {
-          "name_uz": "Xiva tumani",
-          "name_uzk": "Хива тумани",
-          "name_ru": "Хивинский район",
-          "name_en": "Xiva District",
-          "lat": 41.3111,
-          "lon": 60.36
+          "soato": "1712234",
+          "type": "tuman",
+          "name": {
+            "uz": "Karmana tumani",
+            "uz_cyrl": "Кармана тумани",
+            "ru": "Карманинский район",
+            "en": "Karmana District"
+          }
         },
         {
-          "name_uz": "Xonqa tumani",
-          "name_uzk": "Хонқа тумани",
-          "name_ru": "Ханкинский район",
-          "name_en": "Xonqa District",
-          "lat": 41.4667,
-          "lon": 60.7667
+          "soato": "1712238",
+          "type": "tuman",
+          "name": {
+            "uz": "Nurota tumani",
+            "uz_cyrl": "Нурота тумани",
+            "ru": "Нуратинский район",
+            "en": "Nurota District"
+          }
         },
         {
-          "name_uz": "Shovot tumani",
-          "name_uzk": "Шовот тумани",
-          "name_ru": "Шаватский район",
-          "name_en": "Shovot District",
-          "lat": 41.65,
-          "lon": 60.3
+          "soato": "1712244",
+          "type": "tuman",
+          "name": {
+            "uz": "Tomdi tumani",
+            "uz_cyrl": "Томди тумани",
+            "ru": "Тамдынский район",
+            "en": "Tomdi District"
+          }
         },
         {
-          "name_uz": "To'proqqal'a tumani",
-          "name_uzk": "Тўпроққалъа тумани",
-          "name_ru": "Тупраккалинский район",
-          "name_en": "Toʻproqqalʼa District",
-          "lat": 41.2172,
-          "lon": 61.1214
+          "soato": "1712248",
+          "type": "tuman",
+          "name": {
+            "uz": "Uchquduq tumani",
+            "uz_cyrl": "Учқудуқ тумани",
+            "ru": "Учкудукский район",
+            "en": "Uchquduq District"
+          }
         },
         {
-          "name_uz": "Yangiariq tumani",
-          "name_uzk": "Янгиариқ тумани",
-          "name_ru": "Янгиарыкский район",
-          "name_en": "Yangiariq District",
-          "lat": 41.4242,
-          "lon": 60.5969
+          "soato": "1712251",
+          "type": "tuman",
+          "name": {
+            "uz": "Xatirchi tumani",
+            "uz_cyrl": "Хатирчи тумани",
+            "ru": "Хатырчинский район",
+            "en": "Xatirchi District"
+          }
         },
         {
-          "name_uz": "Yangibozor tumani",
-          "name_uzk": "Янгибозор тумани",
-          "name_ru": "Янгибазарский район",
-          "name_en": "Yangibozor District",
-          "lat": 41.6425,
-          "lon": 60.5739
+          "soato": "1712401",
+          "type": "shahar",
+          "name": {
+            "uz": "Navoiy shahri",
+            "uz_cyrl": "Навоий шаҳри",
+            "ru": "город Навои",
+            "en": "Navoiy City"
+          }
         },
         {
-          "name_uz": "Qo'shko'pir tumani",
-          "name_uzk": "Қўшкўпир тумани",
-          "name_ru": "Кошкупырский район",
-          "name_en": "Qoʻshkoʻpir District",
-          "lat": 41.5292,
-          "lon": 60.0717
+          "soato": "1712408",
+          "type": "shahar",
+          "name": {
+            "uz": "Zarafshon shahri",
+            "uz_cyrl": "Зарафшон шаҳри",
+            "ru": "город Зарафшан",
+            "en": "Zarafshon City"
+          }
         },
         {
-          "name_uz": "Urganch tumani",
-          "name_uzk": "Урганч тумани",
-          "name_ru": "Ургенчский район",
-          "name_en": "Urganch District",
-          "lat": 41.6167,
-          "lon": 60.65
-        },
-        {
-          "name_uz": "Urganch shahri",
-          "name_uzk": "Урганч шаҳри",
-          "name_ru": "город Ургенч",
-          "name_en": "Urganch City",
-          "lat": 41.3775,
-          "lon": 60.3617
-        },
-        {
-          "name_uz": "Xiva shahri",
-          "name_uzk": "Хива шаҳри",
-          "name_ru": "город Хива",
-          "name_en": "Xiva City",
-          "lat": 41.3783,
-          "lon": 60.3639
+          "soato": "1712412",
+          "type": "shahar",
+          "name": {
+            "uz": "Gʻozgʻon shahri",
+            "uz_cyrl": "Ғозғон шаҳри",
+            "ru": "город Газган",
+            "en": "Gozgon City"
+          }
         }
-      ],
-      "lat": 41.3775,
-      "lon": 60.3617
+      ]
     },
-    "namangan_region": {
-      "name_uz": "Namangan viloyati",
-      "name_uzk": "Наманган вилояти",
-      "name_ru": "Наманганская область",
-      "name_en": "Namangan Region",
+    {
+      "soato": "1714",
+      "iso": "UZ-NG",
+      "type": "viloyat",
+      "name": {
+        "uz": "Namangan viloyati",
+        "uz_cyrl": "Наманган вилояти",
+        "ru": "Наманганская область",
+        "en": "Namangan Region"
+      },
       "districts": [
         {
-          "name_uz": "Chortoq tumani",
-          "name_uzk": "Чортоқ тумани",
-          "name_ru": "Чартакский район",
-          "name_en": "Chortoq District",
-          "lat": 41.0667,
-          "lon": 71.8167
+          "soato": "1714204",
+          "type": "tuman",
+          "name": {
+            "uz": "Mingbuloq tumani",
+            "uz_cyrl": "Мингбулоқ тумани",
+            "ru": "Мингбулакский район",
+            "en": "Mingbuloq District"
+          }
         },
         {
-          "name_uz": "Chust tumani",
-          "name_uzk": "Чуст тумани",
-          "name_ru": "Чустский район",
-          "name_en": "Chust District",
-          "lat": 41.0153,
-          "lon": 71.2269
+          "soato": "1714207",
+          "type": "tuman",
+          "name": {
+            "uz": "Kosonsoy tumani",
+            "uz_cyrl": "Косонсой тумани",
+            "ru": "Касансайский район",
+            "en": "Kosonsoy District"
+          }
         },
         {
-          "name_uz": "Kosonsoy tumani",
-          "name_uzk": "Косонсой тумани",
-          "name_ru": "Касансайский район",
-          "name_en": "Kosonsoy District",
-          "lat": 41.2553,
-          "lon": 71.5506
+          "soato": "1714212",
+          "type": "tuman",
+          "name": {
+            "uz": "Namangan tumani",
+            "uz_cyrl": "Наманган тумани",
+            "ru": "Наманганский район",
+            "en": "Namangan District"
+          }
         },
         {
-          "name_uz": "Mingbuloq tumani",
-          "name_uzk": "Мингбулоқ тумани",
-          "name_ru": "Мингбулакский район",
-          "name_en": "Mingbuloq District",
-          "lat": 40.9,
-          "lon": 71.3
+          "soato": "1714216",
+          "type": "tuman",
+          "name": {
+            "uz": "Norin tumani",
+            "uz_cyrl": "Норин тумани",
+            "ru": "Нарынский район",
+            "en": "Norin District"
+          }
         },
         {
-          "name_uz": "Namangan tumani",
-          "name_uzk": "Наманган тумани",
-          "name_ru": "Наманганский район",
-          "name_en": "Namangan District",
-          "lat": 41.0167,
-          "lon": 71.6
+          "soato": "1714219",
+          "type": "tuman",
+          "name": {
+            "uz": "Pop tumani",
+            "uz_cyrl": "Поп тумани",
+            "ru": "Папский район",
+            "en": "Pop District"
+          }
         },
         {
-          "name_uz": "Norin tumani",
-          "name_uzk": "Норин тумани",
-          "name_ru": "Нарынский район",
-          "name_en": "Norin District",
-          "lat": 40.8539,
-          "lon": 71.9861
+          "soato": "1714224",
+          "type": "tuman",
+          "name": {
+            "uz": "Toʻraqoʻrgʻon tumani",
+            "uz_cyrl": "Тўрақўрғон тумани",
+            "ru": "Туракурганский район",
+            "en": "Toraqorgon District"
+          }
         },
         {
-          "name_uz": "Pop tumani",
-          "name_uzk": "Поп тумани",
-          "name_ru": "Папский район",
-          "name_en": "Pop District",
-          "lat": 41.0167,
-          "lon": 71.1
+          "soato": "1714229",
+          "type": "tuman",
+          "name": {
+            "uz": "Uychi tumani",
+            "uz_cyrl": "Уйчи тумани",
+            "ru": "Уйчинский район",
+            "en": "Uychi District"
+          }
         },
         {
-          "name_uz": "To'raqo'rg'on tumani",
-          "name_uzk": "Тўрақўрғон тумани",
-          "name_ru": "Туракурганский район",
-          "name_en": "Toʻraqoʻrgʻon District",
-          "lat": 41.0,
-          "lon": 71.5167
+          "soato": "1714234",
+          "type": "tuman",
+          "name": {
+            "uz": "Uchqoʻrgʻon tumani",
+            "uz_cyrl": "Учқўрғон тумани",
+            "ru": "Учкурганский район",
+            "en": "Uchqorgon District"
+          }
         },
         {
-          "name_uz": "Uychi tumani",
-          "name_uzk": "Уйчи тумани",
-          "name_ru": "Уйчинский район",
-          "name_en": "Uychi District",
-          "lat": 41.05,
-          "lon": 71.7667
+          "soato": "1714236",
+          "type": "tuman",
+          "name": {
+            "uz": "Chortoq tumani",
+            "uz_cyrl": "Чортоқ тумани",
+            "ru": "Чартакский район",
+            "en": "Chortoq District"
+          }
         },
         {
-          "name_uz": "Uchqo'rg'on tumani",
-          "name_uzk": "Учқўрғон тумани",
-          "name_ru": "Учкурганский район",
-          "name_en": "Uchqoʻrgʻon District",
-          "lat": 41.1147,
-          "lon": 72.0786
+          "soato": "1714237",
+          "type": "tuman",
+          "name": {
+            "uz": "Chust tumani",
+            "uz_cyrl": "Чуст тумани",
+            "ru": "Чустский район",
+            "en": "Chust District"
+          }
         },
         {
-          "name_uz": "Yangiqo'rg'on tumani",
-          "name_uzk": "Янгиқўрғон тумани",
-          "name_ru": "Янгикурганский район",
-          "name_en": "Yangiqoʻrgʻon District",
-          "lat": 41.2,
-          "lon": 71.7167
+          "soato": "1714242",
+          "type": "tuman",
+          "name": {
+            "uz": "Yangiqoʻrgʻon tumani",
+            "uz_cyrl": "Янгиқўрғон тумани",
+            "ru": "Янгикурганский район",
+            "en": "Yangiqorgon District"
+          }
         },
         {
-          "name_uz": "Davlatobod tumani",
-          "name_uzk": "Давлетобод тумани",
-          "name_ru": "Давлатабадский район",
-          "name_en": "Davlatobod District",
-          "lat": 40.9944,
-          "lon": 71.6033
-        },
-        {
-          "name_uz": "Yangi Namangan tumani",
-          "name_uzk": "Янги Наманган тумани",
-          "name_ru": "Янги Наманганский район",
-          "name_en": "Yangi Namangan District",
-          "lat": 41.025,
-          "lon": 71.655
-        },
-        {
-          "name_uz": "Namangan shahri",
-          "name_uzk": "Наманган шаҳри",
-          "name_ru": "город Наманган",
-          "name_en": "Namangan City",
-          "lat": 40.9983,
-          "lon": 71.6726
+          "soato": "1714401",
+          "type": "shahar",
+          "name": {
+            "uz": "Namangan shahri",
+            "uz_cyrl": "Наманган шаҳри",
+            "ru": "город Наманган",
+            "en": "Namangan City"
+          }
         }
-      ],
-      "lat": 40.9983,
-      "lon": 71.6726
+      ]
     },
-    "navoiy_region": {
-      "name_uz": "Navoiy viloyati",
-      "name_uzk": "Навоий вилояти",
-      "name_ru": "Навоийская область",
-      "name_en": "Navoiy Region",
+    {
+      "soato": "1718",
+      "iso": "UZ-SA",
+      "type": "viloyat",
+      "name": {
+        "uz": "Samarqand viloyati",
+        "uz_cyrl": "Самарқанд вилояти",
+        "ru": "Самаркандская область",
+        "en": "Samarkand Region"
+      },
       "districts": [
         {
-          "name_uz": "Karmana tumani",
-          "name_uzk": "Кармана тумани",
-          "name_ru": "Карманинский район",
-          "name_en": "Karmana District",
-          "lat": 40.1333,
-          "lon": 65.3667
+          "soato": "1718203",
+          "type": "tuman",
+          "name": {
+            "uz": "Oqdaryo tumani",
+            "uz_cyrl": "Оқдарё тумани",
+            "ru": "Акдарьинский район",
+            "en": "Oqdaryo District"
+          }
         },
         {
-          "name_uz": "Konimex tumani",
-          "name_uzk": "Конимех тумани",
-          "name_ru": "Канимехский район",
-          "name_en": "Konimex District",
-          "lat": 40.2886,
-          "lon": 65.0564
+          "soato": "1718206",
+          "type": "tuman",
+          "name": {
+            "uz": "Bulungʻur tumani",
+            "uz_cyrl": "Булунғур тумани",
+            "ru": "Булунгурский район",
+            "en": "Bulungur District"
+          }
         },
         {
-          "name_uz": "Xatirchi tumani",
-          "name_uzk": "Хатирчи тумани",
-          "name_ru": "Хатырчинский район",
-          "name_en": "Xatirchi District",
-          "lat": 40.1667,
-          "lon": 65.9333
+          "soato": "1718209",
+          "type": "tuman",
+          "name": {
+            "uz": "Jomboy tumani",
+            "uz_cyrl": "Жомбой тумани",
+            "ru": "Джамбайский район",
+            "en": "Jomboy District"
+          }
         },
         {
-          "name_uz": "Navbahor tumani",
-          "name_uzk": "Навбаҳор тумани",
-          "name_ru": "Навбахорский район",
-          "name_en": "Navbahor District",
-          "lat": 40.15,
-          "lon": 65.65
+          "soato": "1718212",
+          "type": "tuman",
+          "name": {
+            "uz": "Ishtixon tumani",
+            "uz_cyrl": "Иштихон тумани",
+            "ru": "Иштыханский район",
+            "en": "Ishtixon District"
+          }
         },
         {
-          "name_uz": "Nurota tumani",
-          "name_uzk": "Нурота тумани",
-          "name_ru": "Нуратинский район",
-          "name_en": "Nurota District",
-          "lat": 40.5653,
-          "lon": 65.6881
+          "soato": "1718215",
+          "type": "tuman",
+          "name": {
+            "uz": "Kattaqoʻrgʻon tumani",
+            "uz_cyrl": "Каттақўрғон тумани",
+            "ru": "Каттакурганский район",
+            "en": "Kattaqorgon District"
+          }
         },
         {
-          "name_uz": "Tomdi tumani",
-          "name_uzk": "Томди тумани",
-          "name_ru": "Тамдынский район",
-          "name_en": "Tomdi District",
-          "lat": 41.7333,
-          "lon": 64.6333
+          "soato": "1718216",
+          "type": "tuman",
+          "name": {
+            "uz": "Qoʻshrabot tumani",
+            "uz_cyrl": "Қўшработ тумани",
+            "ru": "Кошрабадский район",
+            "en": "Qoshrabot District"
+          }
         },
         {
-          "name_uz": "Uchquduq tumani",
-          "name_uzk": "Учкудуқ тумани",
-          "name_ru": "Учкудукский район",
-          "name_en": "Uchquduq District",
-          "lat": 42.1578,
-          "lon": 63.5514
+          "soato": "1718218",
+          "type": "tuman",
+          "name": {
+            "uz": "Narpay tumani",
+            "uz_cyrl": "Нарпай тумани",
+            "ru": "Нарпайский район",
+            "en": "Narpay District"
+          }
         },
         {
-          "name_uz": "Qiziltepa tumani",
-          "name_uzk": "Қизилтепа тумани",
-          "name_ru": "Кызылтепинский район",
-          "name_en": "Qiziltepa District",
-          "lat": 40.0308,
-          "lon": 64.8458
+          "soato": "1718224",
+          "type": "tuman",
+          "name": {
+            "uz": "Payariq tumani",
+            "uz_cyrl": "Паяриқ тумани",
+            "ru": "Пайарыкский район",
+            "en": "Payariq District"
+          }
         },
         {
-          "name_uz": "Navoiy shahri",
-          "name_uzk": "Навоий шаҳри",
-          "name_ru": "город Навои",
-          "name_en": "Navoiy City",
-          "lat": 40.0844,
-          "lon": 65.3792
+          "soato": "1718227",
+          "type": "tuman",
+          "name": {
+            "uz": "Pastdargʻom tumani",
+            "uz_cyrl": "Пастдарғом тумани",
+            "ru": "Пастдаргомский район",
+            "en": "Pastdargom District"
+          }
         },
         {
-          "name_uz": "Zarafshon shahri",
-          "name_uzk": "Зарафшон шаҳри",
-          "name_ru": "город Зарафшан",
-          "name_en": "Zarafshon City",
-          "lat": 41.6167,
-          "lon": 64.1833
+          "soato": "1718230",
+          "type": "tuman",
+          "name": {
+            "uz": "Paxtachi tumani",
+            "uz_cyrl": "Пахтачи тумани",
+            "ru": "Пахтачийский район",
+            "en": "Paxtachi District"
+          }
+        },
+        {
+          "soato": "1718233",
+          "type": "tuman",
+          "name": {
+            "uz": "Samarqand tumani",
+            "uz_cyrl": "Самарқанд тумани",
+            "ru": "Самаркандский район",
+            "en": "Samarqand District"
+          }
+        },
+        {
+          "soato": "1718235",
+          "type": "tuman",
+          "name": {
+            "uz": "Nurobod tumani",
+            "uz_cyrl": "Нуробод тумани",
+            "ru": "Нурабадский район",
+            "en": "Nurobod District"
+          }
+        },
+        {
+          "soato": "1718236",
+          "type": "tuman",
+          "name": {
+            "uz": "Urgut tumani",
+            "uz_cyrl": "Ургут тумани",
+            "ru": "Ургутский район",
+            "en": "Urgut District"
+          }
+        },
+        {
+          "soato": "1718238",
+          "type": "tuman",
+          "name": {
+            "uz": "Tayloq tumani",
+            "uz_cyrl": "Тайлоқ тумани",
+            "ru": "Тайлакский район",
+            "en": "Tayloq District"
+          }
+        },
+        {
+          "soato": "1718401",
+          "type": "shahar",
+          "name": {
+            "uz": "Samarqand shahri",
+            "uz_cyrl": "Самарқанд шаҳри",
+            "ru": "город Самарканд",
+            "en": "Samarkand City"
+          }
+        },
+        {
+          "soato": "1718406",
+          "type": "shahar",
+          "name": {
+            "uz": "Kattaqoʻrgʻon shahri",
+            "uz_cyrl": "Каттақўрғон шаҳри",
+            "ru": "город Каттакурган",
+            "en": "Kattaqorgon City"
+          }
         }
-      ],
-      "lat": 40.0844,
-      "lon": 65.3792
+      ]
     },
-    "kashkadarya_region": {
-      "name_uz": "Qashqadaryo viloyati",
-      "name_uzk": "Қашқадарё вилояти",
-      "name_ru": "Кашкадарьинская область",
-      "name_en": "Kashkadarya Region",
+    {
+      "soato": "1722",
+      "iso": "UZ-SU",
+      "type": "viloyat",
+      "name": {
+        "uz": "Surxondaryo viloyati",
+        "uz_cyrl": "Сурхондарё вилояти",
+        "ru": "Сурхандарьинская область",
+        "en": "Surkhandarya Region"
+      },
       "districts": [
         {
-          "name_uz": "Chiroqchi tumani",
-          "name_uzk": "Чироқчи тумани",
-          "name_ru": "Чиракчинский район",
-          "name_en": "Chiroqchi District",
-          "lat": 39.0333,
-          "lon": 66.0
+          "soato": "1722201",
+          "type": "tuman",
+          "name": {
+            "uz": "Oltinsoy tumani",
+            "uz_cyrl": "Олтинсой тумани",
+            "ru": "Алтынсайский район",
+            "en": "Oltinsoy District"
+          }
         },
         {
-          "name_uz": "Dehqonobod tumani",
-          "name_uzk": "Деҳқонобод тумани",
-          "name_ru": "Дехканабадский район",
-          "name_en": "Dehqonobod District",
-          "lat": 38.3333,
-          "lon": 66.5
+          "soato": "1722202",
+          "type": "tuman",
+          "name": {
+            "uz": "Angor tumani",
+            "uz_cyrl": "Ангор тумани",
+            "ru": "Ангорский район",
+            "en": "Angor District"
+          }
         },
         {
-          "name_uz": "G'uzor tumani",
-          "name_uzk": "Ғузор тумани",
-          "name_ru": "Гузарский район",
-          "name_en": "Gʻuzor District",
-          "lat": 38.6214,
-          "lon": 66.2486
+          "soato": "1722203",
+          "type": "tuman",
+          "name": {
+            "uz": "Bandixon tumani",
+            "uz_cyrl": "Бандихон тумани",
+            "ru": "Бандиханский район",
+            "en": "Bandixon District"
+          }
         },
         {
-          "name_uz": "Kasbi tumani",
-          "name_uzk": "Касби тумани",
-          "name_ru": "Касбинский район",
-          "name_en": "Kasbi District",
-          "lat": 38.9328,
-          "lon": 65.4053
+          "soato": "1722204",
+          "type": "tuman",
+          "name": {
+            "uz": "Boysun tumani",
+            "uz_cyrl": "Бойсун тумани",
+            "ru": "Байсунский район",
+            "en": "Boysun District"
+          }
         },
         {
-          "name_uz": "Kitob tumani",
-          "name_uzk": "Китоб тумани",
-          "name_ru": "Китабский район",
-          "name_en": "Kitob District",
-          "lat": 39.1347,
-          "lon": 66.8833
+          "soato": "1722207",
+          "type": "tuman",
+          "name": {
+            "uz": "Muzrabot tumani",
+            "uz_cyrl": "Музработ тумани",
+            "ru": "Музрабадский район",
+            "en": "Muzrabot District"
+          }
         },
         {
-          "name_uz": "Koson tumani",
-          "name_uzk": "Косон тумани",
-          "name_ru": "Касанский район",
-          "name_en": "Koson District",
-          "lat": 39.0381,
-          "lon": 65.3839
+          "soato": "1722210",
+          "type": "tuman",
+          "name": {
+            "uz": "Denov tumani",
+            "uz_cyrl": "Денов тумани",
+            "ru": "Денауский район",
+            "en": "Denov District"
+          }
         },
         {
-          "name_uz": "Mirishkor tumani",
-          "name_uzk": "Миришкор тумани",
-          "name_ru": "Миришкорский район",
-          "name_en": "Mirishkor District",
-          "lat": 38.79,
-          "lon": 65.05
+          "soato": "1722212",
+          "type": "tuman",
+          "name": {
+            "uz": "Jarqoʻrgʻon tumani",
+            "uz_cyrl": "Жарқўрғон тумани",
+            "ru": "Джаркурганский район",
+            "en": "Jarqorgon District"
+          }
         },
         {
-          "name_uz": "Muborak tumani",
-          "name_uzk": "Муборак тумани",
-          "name_ru": "Мубарекский район",
-          "name_en": "Muborak District",
-          "lat": 39.2611,
-          "lon": 65.1528
+          "soato": "1722214",
+          "type": "tuman",
+          "name": {
+            "uz": "Qumqoʻrgʻon tumani",
+            "uz_cyrl": "Қумқўрғон тумани",
+            "ru": "Кумкурганский район",
+            "en": "Qumqorgon District"
+          }
         },
         {
-          "name_uz": "Nishon tumani",
-          "name_uzk": "Нишон тумани",
-          "name_ru": "Нишанский район",
-          "name_en": "Nishan District",
-          "lat": 38.5447,
-          "lon": 65.3789
+          "soato": "1722215",
+          "type": "tuman",
+          "name": {
+            "uz": "Qiziriq tumani",
+            "uz_cyrl": "Қизириқ тумани",
+            "ru": "Кызырикский район",
+            "en": "Qiziriq District"
+          }
         },
         {
-          "name_uz": "Shahrisabz tumani",
-          "name_uzk": "Шаҳрисабз тумани",
-          "name_ru": "Шахрисабзский район",
-          "name_en": "Shahrisabz District",
-          "lat": 39.05,
-          "lon": 66.8333
+          "soato": "1722217",
+          "type": "tuman",
+          "name": {
+            "uz": "Sariosiyo tumani",
+            "uz_cyrl": "Сариосиё тумани",
+            "ru": "Сариасийский район",
+            "en": "Sariosiyo District"
+          }
         },
         {
-          "name_uz": "Ko'kdala tumani",
-          "name_uzk": "Кўкдала тумани",
-          "name_ru": "Кукдалинский район",
-          "name_en": "Koʻkdala District",
-          "lat": 39.1667,
-          "lon": 65.6667
+          "soato": "1722220",
+          "type": "tuman",
+          "name": {
+            "uz": "Termiz tumani",
+            "uz_cyrl": "Термиз тумани",
+            "ru": "Термезский район",
+            "en": "Termiz District"
+          }
         },
         {
-          "name_uz": "Yakkabog' tumani",
-          "name_uzk": "Яккабоғ тумани",
-          "name_ru": "Яккабагский район",
-          "name_en": "Yakkabogʻ District",
-          "lat": 38.9803,
-          "lon": 66.6711
+          "soato": "1722221",
+          "type": "tuman",
+          "name": {
+            "uz": "Uzun tumani",
+            "uz_cyrl": "Узун тумани",
+            "ru": "Узунский район",
+            "en": "Uzun District"
+          }
         },
         {
-          "name_uz": "Qamashi tumani",
-          "name_uzk": "Қамаши тумани",
-          "name_ru": "Камашинский район",
-          "name_en": "Qamashi District",
-          "lat": 38.8333,
-          "lon": 66.4167
+          "soato": "1722223",
+          "type": "tuman",
+          "name": {
+            "uz": "Sherobod tumani",
+            "uz_cyrl": "Шеробод тумани",
+            "ru": "Шерабадский район",
+            "en": "Sherobod District"
+          }
         },
         {
-          "name_uz": "Qarshi tumani",
-          "name_uzk": "Қарши тумани",
-          "name_ru": "Каршинский район",
-          "name_en": "Qarshi District",
-          "lat": 38.85,
-          "lon": 65.8
+          "soato": "1722226",
+          "type": "tuman",
+          "name": {
+            "uz": "Shoʻrchi tumani",
+            "uz_cyrl": "Шўрчи тумани",
+            "ru": "Шурчинский район",
+            "en": "Shorchi District"
+          }
         },
         {
-          "name_uz": "Qarshi shahri",
-          "name_uzk": "Қарши шаҳри",
-          "name_ru": "город Карши",
-          "name_en": "Qarshi City",
-          "lat": 38.8606,
-          "lon": 65.7891
-        },
-        {
-          "name_uz": "Shahrisabz shahri",
-          "name_uzk": "Шаҳрисабз шаҳри",
-          "name_ru": "город Шахрисабз",
-          "name_en": "Shahrisabz City",
-          "lat": 39.0583,
-          "lon": 66.8289
+          "soato": "1722401",
+          "type": "shahar",
+          "name": {
+            "uz": "Termiz shahri",
+            "uz_cyrl": "Термиз шаҳри",
+            "ru": "город Термез",
+            "en": "Termez City"
+          }
         }
-      ],
-      "lat": 38.8606,
-      "lon": 65.7891
+      ]
     },
-    "samarkand_region": {
-      "name_uz": "Samarqand viloyati",
-      "name_uzk": "Самарқанд вилояти",
-      "name_ru": "Самаркандская область",
-      "name_en": "Samarkand Region",
+    {
+      "soato": "1724",
+      "iso": "UZ-SI",
+      "type": "viloyat",
+      "name": {
+        "uz": "Sirdaryo viloyati",
+        "uz_cyrl": "Сирдарё вилояти",
+        "ru": "Сырдарьинская область",
+        "en": "Syrdarya Region"
+      },
       "districts": [
         {
-          "name_uz": "Bulung'ur tumani",
-          "name_uzk": "Булунғур тумани",
-          "name_ru": "Булунгурский район",
-          "name_en": "Bulungʻur District",
-          "lat": 39.7569,
-          "lon": 67.2736
+          "soato": "1724206",
+          "type": "tuman",
+          "name": {
+            "uz": "Oqoltin tumani",
+            "uz_cyrl": "Оқолтин тумани",
+            "ru": "Акалтынский район",
+            "en": "Oqoltin District"
+          }
         },
         {
-          "name_uz": "Ishtixon tumani",
-          "name_uzk": "Иштихон тумани",
-          "name_ru": "Иштыханский район",
-          "name_en": "Ishtixon District",
-          "lat": 39.965,
-          "lon": 66.4864
+          "soato": "1724212",
+          "type": "tuman",
+          "name": {
+            "uz": "Boyovut tumani",
+            "uz_cyrl": "Боёвут тумани",
+            "ru": "Баявутский район",
+            "en": "Boyovut District"
+          }
         },
         {
-          "name_uz": "Jomboy tumani",
-          "name_uzk": "Жомбой тумани",
-          "name_ru": "Джамбайский район",
-          "name_en": "Jomboy District",
-          "lat": 39.7,
-          "lon": 66.9333
+          "soato": "1724216",
+          "type": "tuman",
+          "name": {
+            "uz": "Sayxunobod tumani",
+            "uz_cyrl": "Сайхунобод тумани",
+            "ru": "Сайхунабадский район",
+            "en": "Sayxunobod District"
+          }
         },
         {
-          "name_uz": "Kattaqo'rg'on tumani",
-          "name_uzk": "Каттақўрғон тумани",
-          "name_ru": "Каттакурганский район",
-          "name_en": "Kattaqoʻrgʻon District",
-          "lat": 39.9,
-          "lon": 66.25
+          "soato": "1724220",
+          "type": "tuman",
+          "name": {
+            "uz": "Guliston tumani",
+            "uz_cyrl": "Гулистон тумани",
+            "ru": "Гулистанский район",
+            "en": "Guliston District"
+          }
         },
         {
-          "name_uz": "Narpay tumani",
-          "name_uzk": "Нарпай тумани",
-          "name_ru": "Нарпайский район",
-          "name_en": "Narpay District",
-          "lat": 39.9328,
-          "lon": 66.0469
+          "soato": "1724226",
+          "type": "tuman",
+          "name": {
+            "uz": "Sardoba tumani",
+            "uz_cyrl": "Сардоба тумани",
+            "ru": "Сардобинский район",
+            "en": "Sardoba District"
+          }
         },
         {
-          "name_uz": "Nurobod tumani",
-          "name_uzk": "Нуробод тумани",
-          "name_ru": "Нурабадский район",
-          "name_en": "Nurobod District",
-          "lat": 39.6,
-          "lon": 66.2833
+          "soato": "1724228",
+          "type": "tuman",
+          "name": {
+            "uz": "Mirzaobod tumani",
+            "uz_cyrl": "Мирзаобод тумани",
+            "ru": "Мирзаабадский район",
+            "en": "Mirzaobod District"
+          }
         },
         {
-          "name_uz": "Oqdaryo tumani",
-          "name_uzk": "Оқдарё тумани",
-          "name_ru": "Акдарьинский район",
-          "name_en": "Oqdaryo District",
-          "lat": 39.8,
-          "lon": 66.6833
+          "soato": "1724231",
+          "type": "tuman",
+          "name": {
+            "uz": "Sirdaryo tumani",
+            "uz_cyrl": "Сирдарё тумани",
+            "ru": "Сырдарьинский район",
+            "en": "Sirdaryo District"
+          }
         },
         {
-          "name_uz": "Paxtachi tumani",
-          "name_uzk": "Пахтачи тумани",
-          "name_ru": "Пахтачийский район",
-          "name_en": "Paxtachi District",
-          "lat": 40.0347,
-          "lon": 65.9189
+          "soato": "1724235",
+          "type": "tuman",
+          "name": {
+            "uz": "Xovos tumani",
+            "uz_cyrl": "Ховос тумани",
+            "ru": "Хавастский район",
+            "en": "Xovos District"
+          }
         },
         {
-          "name_uz": "Payariq tumani",
-          "name_uzk": "Паяриқ тумани",
-          "name_ru": "Пайарыкский район",
-          "name_en": "Payariq District",
-          "lat": 40.0167,
-          "lon": 66.85
+          "soato": "1724401",
+          "type": "shahar",
+          "name": {
+            "uz": "Guliston shahri",
+            "uz_cyrl": "Гулистон шаҳри",
+            "ru": "город Гулистан",
+            "en": "Guliston City"
+          }
         },
         {
-          "name_uz": "Pastdarg'om tumani",
-          "name_uzk": "Пастдарғом тумани",
-          "name_ru": "Пастдаргомский район",
-          "name_en": "Pastdargʻom District",
-          "lat": 39.6333,
-          "lon": 66.6667
+          "soato": "1724410",
+          "type": "shahar",
+          "name": {
+            "uz": "Shirin shahri",
+            "uz_cyrl": "Ширин шаҳри",
+            "ru": "город Ширин",
+            "en": "Shirin City"
+          }
         },
         {
-          "name_uz": "Samarqand tumani",
-          "name_uzk": "Самарқанд тумани",
-          "name_ru": "Самаркандский район",
-          "name_en": "Samarkand District",
-          "lat": 39.5833,
-          "lon": 67.0
-        },
-        {
-          "name_uz": "Toyloq tumani",
-          "name_uzk": "Тойлоқ тумани",
-          "name_ru": "Тайлакский район",
-          "name_en": "Toyloq District",
-          "lat": 39.6136,
-          "lon": 67.1197
-        },
-        {
-          "name_uz": "Urgut tumani",
-          "name_uzk": "Ургут тумани",
-          "name_ru": "Ургутский район",
-          "name_en": "Urgut District",
-          "lat": 39.4047,
-          "lon": 67.2519
-        },
-        {
-          "name_uz": "Qo'shrabot tumani",
-          "name_uzk": "Қўшработ тумани",
-          "name_ru": "Кошрабадский район",
-          "name_en": "Qoʻshrabot District",
-          "lat": 40.2667,
-          "lon": 66.6833
-        },
-        {
-          "name_uz": "Samarqand shahri",
-          "name_uzk": "Самарқанд шаҳри",
-          "name_ru": "город Самарканд",
-          "name_en": "Samarkand City",
-          "lat": 39.6542,
-          "lon": 66.9597
-        },
-        {
-          "name_uz": "Kattaqo'rg'on shahri",
-          "name_uzk": "Каттақўрғон шаҳри",
-          "name_ru": "город Каттакурган",
-          "name_en": "Kattaqoʻrgʻon City",
-          "lat": 39.8972,
-          "lon": 66.2611
+          "soato": "1724413",
+          "type": "shahar",
+          "name": {
+            "uz": "Yangiyer shahri",
+            "uz_cyrl": "Янгиер шаҳри",
+            "ru": "город Янгиер",
+            "en": "Yangiyer City"
+          }
         }
-      ],
-      "lat": 39.6542,
-      "lon": 66.9597
+      ]
     },
-    "syrdarya_region": {
-      "name_uz": "Sirdaryo viloyati",
-      "name_uzk": "Сирдарё вилояти",
-      "name_ru": "Сырдарьинская область",
-      "name_en": "Syrdarya Region",
+    {
+      "soato": "1726",
+      "iso": "UZ-TK",
+      "type": "shahar",
+      "name": {
+        "uz": "Toshkent shahri",
+        "uz_cyrl": "Тошкент шаҳри",
+        "ru": "город Ташкент",
+        "en": "Tashkent City"
+      },
       "districts": [
         {
-          "name_uz": "Boyovut tumani",
-          "name_uzk": "Боёвут тумани",
-          "name_ru": "Баявутский район",
-          "name_en": "Boyovut District",
-          "lat": 40.4311,
-          "lon": 68.9667
+          "soato": "1726262",
+          "type": "tuman",
+          "name": {
+            "uz": "Uchtepa tumani",
+            "uz_cyrl": "Учтепа тумани",
+            "ru": "Учтепинский район",
+            "en": "Uchtepa District"
+          }
         },
         {
-          "name_uz": "Guliston tumani",
-          "name_uzk": "Гулистон тумани",
-          "name_ru": "Гулистанский район",
-          "name_en": "Guliston District",
-          "lat": 40.5,
-          "lon": 68.8167
+          "soato": "1726264",
+          "type": "tuman",
+          "name": {
+            "uz": "Bektemir tumani",
+            "uz_cyrl": "Бектемир тумани",
+            "ru": "Бектемирский район",
+            "en": "Bektemir District"
+          }
         },
         {
-          "name_uz": "Xavast tumani",
-          "name_uzk": "Хаваст тумани",
-          "name_ru": "Хавастский район",
-          "name_en": "Xavast District",
-          "lat": 40.1983,
-          "lon": 68.6742
+          "soato": "1726266",
+          "type": "tuman",
+          "name": {
+            "uz": "Yunusobod tumani",
+            "uz_cyrl": "Юнусобод тумани",
+            "ru": "Юнусабадский район",
+            "en": "Yunusobod District"
+          }
         },
         {
-          "name_uz": "Mirzaobod tumani",
-          "name_uzk": "Мирзаобoд тумани",
-          "name_ru": "Мирзаабадский район",
-          "name_en": "Mirzaobod District",
-          "lat": 40.5167,
-          "lon": 68.5333
+          "soato": "1726269",
+          "type": "tuman",
+          "name": {
+            "uz": "Mirzo Ulugʻbek tumani",
+            "uz_cyrl": "Мирзо Улуғбек тумани",
+            "ru": "Мирзо-Улугбекский район",
+            "en": "Mirzo Ulugbek District"
+          }
         },
         {
-          "name_uz": "Oqoltin tumani",
-          "name_uzk": "Оқолтин тумани",
-          "name_ru": "Акалтынский район",
-          "name_en": "Oqoltin District",
-          "lat": 40.4722,
-          "lon": 68.2194
+          "soato": "1726273",
+          "type": "tuman",
+          "name": {
+            "uz": "Mirobod tumani",
+            "uz_cyrl": "Миробод тумани",
+            "ru": "Мирабадский район",
+            "en": "Mirobod District"
+          }
         },
         {
-          "name_uz": "Sayxunobod tumani",
-          "name_uzk": "Сайхунобод тумани",
-          "name_ru": "Сайхунабадский район",
-          "name_en": "Sayxunobod District",
-          "lat": 40.6333,
-          "lon": 68.85
+          "soato": "1726277",
+          "type": "tuman",
+          "name": {
+            "uz": "Shayxontohur tumani",
+            "uz_cyrl": "Шайхонтоҳур тумани",
+            "ru": "Шайхантахурский район",
+            "en": "Shayxontohur District"
+          }
         },
         {
-          "name_uz": "Sardoba tumani",
-          "name_uzk": "Сардоба тумани",
-          "name_ru": "Сардобинский район",
-          "name_en": "Sardoba District",
-          "lat": 40.2319,
-          "lon": 68.1758
+          "soato": "1726280",
+          "type": "tuman",
+          "name": {
+            "uz": "Olmazor tumani",
+            "uz_cyrl": "Олмазор тумани",
+            "ru": "Алмазарский район",
+            "en": "Olmazor District"
+          }
         },
         {
-          "name_uz": "Sirdaryo tumani",
-          "name_uzk": "Сирдарё тумани",
-          "name_ru": "Сырдарьинский район",
-          "name_en": "Sirdaryo District",
-          "lat": 40.85,
-          "lon": 68.6667
+          "soato": "1726283",
+          "type": "tuman",
+          "name": {
+            "uz": "Sergeli tumani",
+            "uz_cyrl": "Сергели тумани",
+            "ru": "Сергелийский район",
+            "en": "Sergeli District"
+          }
         },
         {
-          "name_uz": "Guliston shahri",
-          "name_uzk": "Гулистон шаҳри",
-          "name_ru": "город Гулистан",
-          "name_en": "Guliston City",
-          "lat": 40.4897,
-          "lon": 68.7842
+          "soato": "1726287",
+          "type": "tuman",
+          "name": {
+            "uz": "Yakkasaroy tumani",
+            "uz_cyrl": "Яккасарой тумани",
+            "ru": "Яккасарайский район",
+            "en": "Yakkasaroy District"
+          }
         },
         {
-          "name_uz": "Shirin shahri",
-          "name_uzk": "Ширин шаҳри",
-          "name_ru": "город Ширин",
-          "name_en": "Shirin City",
-          "lat": 40.2289,
-          "lon": 69.1114
+          "soato": "1726290",
+          "type": "tuman",
+          "name": {
+            "uz": "Yashnobod tumani",
+            "uz_cyrl": "Яшнобод тумани",
+            "ru": "Яшнабадский район",
+            "en": "Yashnobod District"
+          }
         },
         {
-          "name_uz": "Yangiyer shahri",
-          "name_uzk": "Янгиер шаҳри",
-          "name_ru": "город Янгиер",
-          "name_en": "Yangiyer City",
-          "lat": 40.2633,
-          "lon": 68.8144
+          "soato": "1726292",
+          "type": "tuman",
+          "name": {
+            "uz": "Yangihayot tumani",
+            "uz_cyrl": "Янгиҳаёт тумани",
+            "ru": "Янгихаётский район",
+            "en": "Yangihayot District"
+          }
+        },
+        {
+          "soato": "1726294",
+          "type": "tuman",
+          "name": {
+            "uz": "Chilonzor tumani",
+            "uz_cyrl": "Чилонзор тумани",
+            "ru": "Чиланзарский район",
+            "en": "Chilonzor District"
+          }
         }
-      ],
-      "lat": 40.4897,
-      "lon": 68.7842
+      ]
     },
-    "surkhandarya_region": {
-      "name_uz": "Surxondaryo viloyati",
-      "name_uzk": "Сурхондарё вилояти",
-      "name_ru": "Сурхандарьинская область",
-      "name_en": "Surkhandarya Region",
+    {
+      "soato": "1727",
+      "iso": "UZ-TO",
+      "type": "viloyat",
+      "name": {
+        "uz": "Toshkent viloyati",
+        "uz_cyrl": "Тошкент вилояти",
+        "ru": "Ташкентская область",
+        "en": "Tashkent Region"
+      },
       "districts": [
         {
-          "name_uz": "Angor tumani",
-          "name_uzk": "Ангор тумани",
-          "name_ru": "Ангорский район",
-          "name_en": "Angor District",
-          "lat": 37.3694,
-          "lon": 67.2458
+          "soato": "1727206",
+          "type": "tuman",
+          "name": {
+            "uz": "Oqqoʻrgʻon tumani",
+            "uz_cyrl": "Оққўрғон тумани",
+            "ru": "Аккурганский район",
+            "en": "Oqqorgon District"
+          }
         },
         {
-          "name_uz": "Boysun tumani",
-          "name_uzk": "Бойсун тумани",
-          "name_ru": "Байсунский район",
-          "name_en": "Boysun District",
-          "lat": 38.2,
-          "lon": 67.2
+          "soato": "1727212",
+          "type": "tuman",
+          "name": {
+            "uz": "Ohangaron tumani",
+            "uz_cyrl": "Оҳангарон тумани",
+            "ru": "Ахангаранский район",
+            "en": "Ohangaron District"
+          }
         },
         {
-          "name_uz": "Denov tumani",
-          "name_uzk": "Денов тумани",
-          "name_ru": "Денауский район",
-          "name_en": "Denov District",
-          "lat": 38.2667,
-          "lon": 67.9
+          "soato": "1727220",
+          "type": "tuman",
+          "name": {
+            "uz": "Bekobod tumani",
+            "uz_cyrl": "Бекобод тумани",
+            "ru": "Бекабадский район",
+            "en": "Bekobod District"
+          }
         },
         {
-          "name_uz": "Jarqo'rg'on tumani",
-          "name_uzk": "Жарқўрғон тумани",
-          "name_ru": "Джаркурганский район",
-          "name_en": "Jarqoʻrgʻon District",
-          "lat": 37.505,
-          "lon": 67.4167
+          "soato": "1727224",
+          "type": "tuman",
+          "name": {
+            "uz": "Boʻstonliq tumani",
+            "uz_cyrl": "Бўстонлиқ тумани",
+            "ru": "Бостанлыкский район",
+            "en": "Bostonliq District"
+          }
         },
         {
-          "name_uz": "Qiziriq tumani",
-          "name_uzk": "Қизириқ тумани",
-          "name_ru": "Кызырикский район",
-          "name_en": "Qizirik District",
-          "lat": 37.6,
-          "lon": 67.25
+          "soato": "1727228",
+          "type": "tuman",
+          "name": {
+            "uz": "Boʻka tumani",
+            "uz_cyrl": "Бўка тумани",
+            "ru": "Букинский район",
+            "en": "Boka District"
+          }
         },
         {
-          "name_uz": "Qumqo'rg'on tumani",
-          "name_uzk": "Қумқўрғон тумани",
-          "name_ru": "Кумкурганский район",
-          "name_en": "Kumqoʻrgʻon District",
-          "lat": 37.8167,
-          "lon": 67.6
+          "soato": "1727233",
+          "type": "tuman",
+          "name": {
+            "uz": "Quyichirchiq tumani",
+            "uz_cyrl": "Қуйичирчиқ тумани",
+            "ru": "Куйичирчикский район",
+            "en": "Quyichirchiq District"
+          }
         },
         {
-          "name_uz": "Muzrabot tumani",
-          "name_uzk": "Музработ тумани",
-          "name_ru": "Музрабадский район",
-          "name_en": "Muzrabot District",
-          "lat": 37.2889,
-          "lon": 66.8286
+          "soato": "1727237",
+          "type": "tuman",
+          "name": {
+            "uz": "Zangiota tumani",
+            "uz_cyrl": "Зангиота тумани",
+            "ru": "Зангиатинский район",
+            "en": "Zangiota District"
+          }
         },
         {
-          "name_uz": "Oltinsoy tumani",
-          "name_uzk": "Олтинсой тумани",
-          "name_ru": "Алтынсайский район",
-          "name_en": "Oltinsoy District",
-          "lat": 38.1667,
-          "lon": 67.75
+          "soato": "1727239",
+          "type": "tuman",
+          "name": {
+            "uz": "Yuqorichirchiq tumani",
+            "uz_cyrl": "Юқоричирчиқ тумани",
+            "ru": "Юкоричирчикский район",
+            "en": "Yuqorichirchiq District"
+          }
         },
         {
-          "name_uz": "Sariosiyo tumani",
-          "name_uzk": "Сариосиё тумани",
-          "name_ru": "Сариасийский район",
-          "name_en": "Sariosiyo District",
-          "lat": 38.4167,
-          "lon": 67.9333
+          "soato": "1727248",
+          "type": "tuman",
+          "name": {
+            "uz": "Qibray tumani",
+            "uz_cyrl": "Қибрай тумани",
+            "ru": "Кибрайский район",
+            "en": "Qibray District"
+          }
         },
         {
-          "name_uz": "Sherobod tumani",
-          "name_uzk": "Шеробод тумани",
-          "name_ru": "Шерабадский район",
-          "name_en": "Sherobod District",
-          "lat": 37.6714,
-          "lon": 67.0125
+          "soato": "1727249",
+          "type": "tuman",
+          "name": {
+            "uz": "Parkent tumani",
+            "uz_cyrl": "Паркент тумани",
+            "ru": "Паркентский район",
+            "en": "Parkent District"
+          }
         },
         {
-          "name_uz": "Sho'rchi tumani",
-          "name_uzk": "Шўрчи тумани",
-          "name_ru": "Шурчинский район",
-          "name_en": "Shoʻrchi District",
-          "lat": 37.9944,
-          "lon": 67.7875
+          "soato": "1727250",
+          "type": "tuman",
+          "name": {
+            "uz": "Piskent tumani",
+            "uz_cyrl": "Пискент тумани",
+            "ru": "Пскентский район",
+            "en": "Piskent District"
+          }
         },
         {
-          "name_uz": "Termiz tumani",
-          "name_uzk": "Термиз тумани",
-          "name_ru": "Термезский район",
-          "name_en": "Termiz District",
-          "lat": 37.3,
-          "lon": 67.3
+          "soato": "1727253",
+          "type": "tuman",
+          "name": {
+            "uz": "Oʻrtachirchiq tumani",
+            "uz_cyrl": "Ўртачирчиқ тумани",
+            "ru": "Уртачирчикский район",
+            "en": "Ortachirchiq District"
+          }
         },
         {
-          "name_uz": "Uzun tumani",
-          "name_uzk": "Узун тумани",
-          "name_ru": "Узунский район",
-          "name_en": "Uzun District",
-          "lat": 38.4167,
-          "lon": 68.0833
+          "soato": "1727256",
+          "type": "tuman",
+          "name": {
+            "uz": "Chinoz tumani",
+            "uz_cyrl": "Чиноз тумани",
+            "ru": "Чиназский район",
+            "en": "Chinoz District"
+          }
         },
         {
-          "name_uz": "Bandixon tumani",
-          "name_uzk": "Бандихон тумани",
-          "name_ru": "Бандиханский район",
-          "name_en": "Bandixon District",
-          "lat": 38.0333,
-          "lon": 67.3167
+          "soato": "1727259",
+          "type": "tuman",
+          "name": {
+            "uz": "Yangiyoʻl tumani",
+            "uz_cyrl": "Янгийўл тумани",
+            "ru": "Янгиюльский район",
+            "en": "Yangiyol District"
+          }
         },
         {
-          "name_uz": "Termiz shahri",
-          "name_uzk": "Термиз шаҳри",
-          "name_ru": "город Термез",
-          "name_en": "Termiz City",
-          "lat": 37.2242,
-          "lon": 67.2783
+          "soato": "1727265",
+          "type": "tuman",
+          "name": {
+            "uz": "Toshkent tumani",
+            "uz_cyrl": "Тошкент тумани",
+            "ru": "Ташкентский район",
+            "en": "Toshkent District"
+          }
+        },
+        {
+          "soato": "1727401",
+          "type": "shahar",
+          "name": {
+            "uz": "Nurafshon shahri",
+            "uz_cyrl": "Нурафшон шаҳри",
+            "ru": "город Нурафшан",
+            "en": "Nurafshon City"
+          }
+        },
+        {
+          "soato": "1727404",
+          "type": "shahar",
+          "name": {
+            "uz": "Olmaliq shahri",
+            "uz_cyrl": "Олмалиқ шаҳри",
+            "ru": "город Алмалык",
+            "en": "Olmaliq City"
+          }
+        },
+        {
+          "soato": "1727407",
+          "type": "shahar",
+          "name": {
+            "uz": "Angren shahri",
+            "uz_cyrl": "Ангрен шаҳри",
+            "ru": "город Ангрен",
+            "en": "Angren City"
+          }
+        },
+        {
+          "soato": "1727413",
+          "type": "shahar",
+          "name": {
+            "uz": "Bekobod shahri",
+            "uz_cyrl": "Бекобод шаҳри",
+            "ru": "город Бекабад",
+            "en": "Bekobod City"
+          }
+        },
+        {
+          "soato": "1727415",
+          "type": "shahar",
+          "name": {
+            "uz": "Ohangaron shahri",
+            "uz_cyrl": "Оҳангарон шаҳри",
+            "ru": "город Ахангаран",
+            "en": "Ohangaron City"
+          }
+        },
+        {
+          "soato": "1727419",
+          "type": "shahar",
+          "name": {
+            "uz": "Chirchiq shahri",
+            "uz_cyrl": "Чирчиқ шаҳри",
+            "ru": "город Чирчик",
+            "en": "Chirchiq City"
+          }
+        },
+        {
+          "soato": "1727424",
+          "type": "shahar",
+          "name": {
+            "uz": "Yangiyoʻl shahri",
+            "uz_cyrl": "Янгийўл шаҳри",
+            "ru": "город Янгиюль",
+            "en": "Yangiyol City"
+          }
         }
-      ],
-      "lat": 37.2242,
-      "lon": 67.2783
+      ]
     },
-    "tashkent_region": {
-      "name_uz": "Toshkent viloyati",
-      "name_uzk": "Тошкент вилояти",
-      "name_ru": "Ташкентская область",
-      "name_en": "Tashkent Region",
+    {
+      "soato": "1730",
+      "iso": "UZ-FA",
+      "type": "viloyat",
+      "name": {
+        "uz": "Fargʻona viloyati",
+        "uz_cyrl": "Фарғона вилояти",
+        "ru": "Ферганская область",
+        "en": "Fergana Region"
+      },
       "districts": [
         {
-          "name_uz": "Bekobod tumani",
-          "name_uzk": "Бекобод тумани",
-          "name_ru": "Бекабадский район",
-          "name_en": "Bekobod District",
-          "lat": 40.2333,
-          "lon": 69.15
+          "soato": "1730203",
+          "type": "tuman",
+          "name": {
+            "uz": "Oltiariq tumani",
+            "uz_cyrl": "Олтиариқ тумани",
+            "ru": "Алтыарыкский район",
+            "en": "Oltiariq District"
+          }
         },
         {
-          "name_uz": "Bo'stonliq tumani",
-          "name_uzk": "Бўстонлиқ тумани",
-          "name_ru": "Бостанлыкский район",
-          "name_en": "Boʻstonliq District",
-          "lat": 41.6333,
-          "lon": 70.0
+          "soato": "1730206",
+          "type": "tuman",
+          "name": {
+            "uz": "Qoʻshtepa tumani",
+            "uz_cyrl": "Қўштепа тумани",
+            "ru": "Куштепинский район",
+            "en": "Qoshtepa District"
+          }
         },
         {
-          "name_uz": "Bo'ka tumani",
-          "name_uzk": "Бўка тумани",
-          "name_ru": "Букинский район",
-          "name_en": "Boʻka District",
-          "lat": 40.8167,
-          "lon": 69.2
+          "soato": "1730209",
+          "type": "tuman",
+          "name": {
+            "uz": "Bagʻdod tumani",
+            "uz_cyrl": "Бағдод тумани",
+            "ru": "Багдадский район",
+            "en": "Bagdod District"
+          }
         },
         {
-          "name_uz": "Chinoz tumani",
-          "name_uzk": "Чиноз тумани",
-          "name_ru": "Чиназский район",
-          "name_en": "Chinoz District",
-          "lat": 40.9333,
-          "lon": 68.75
+          "soato": "1730212",
+          "type": "tuman",
+          "name": {
+            "uz": "Buvayda tumani",
+            "uz_cyrl": "Бувайда тумани",
+            "ru": "Бувайдинский район",
+            "en": "Buvayda District"
+          }
         },
         {
-          "name_uz": "Qibray tumani",
-          "name_uzk": "Қибрай тумани",
-          "name_ru": "Кибрайский район",
-          "name_en": "Qibray District",
-          "lat": 41.4,
-          "lon": 69.4667
+          "soato": "1730215",
+          "type": "tuman",
+          "name": {
+            "uz": "Beshariq tumani",
+            "uz_cyrl": "Бешариқ тумани",
+            "ru": "Бешарыкский район",
+            "en": "Beshariq District"
+          }
         },
         {
-          "name_uz": "Parkent tumani",
-          "name_uzk": "Паркент тумани",
-          "name_ru": "Паркентский район",
-          "name_en": "Parkent District",
-          "lat": 41.3,
-          "lon": 69.6667
+          "soato": "1730218",
+          "type": "tuman",
+          "name": {
+            "uz": "Quva tumani",
+            "uz_cyrl": "Қува тумани",
+            "ru": "Кувинский район",
+            "en": "Quva District"
+          }
         },
         {
-          "name_uz": "Piskent tumani",
-          "name_uzk": "Пискент тумани",
-          "name_ru": "Пскентский район",
-          "name_en": "Piskent District",
-          "lat": 40.9,
-          "lon": 69.35
+          "soato": "1730221",
+          "type": "tuman",
+          "name": {
+            "uz": "Uchkoʻprik tumani",
+            "uz_cyrl": "Учкўприк тумани",
+            "ru": "Учкуприкский район",
+            "en": "Uchkoprik District"
+          }
         },
         {
-          "name_uz": "O'rtachirchiq tumani",
-          "name_uzk": "Ўртачирчиқ тумани",
-          "name_ru": "Уртачирчикский район",
-          "name_en": "Oʻrtachirchiq District",
-          "lat": 41.1167,
-          "lon": 69.3667
+          "soato": "1730224",
+          "type": "tuman",
+          "name": {
+            "uz": "Rishton tumani",
+            "uz_cyrl": "Риштон тумани",
+            "ru": "Риштанский район",
+            "en": "Rishton District"
+          }
         },
         {
-          "name_uz": "Quyichirchiq tumani",
-          "name_uzk": "Қуйичирчиқ тумани",
-          "name_ru": "Куйичирчикский район",
-          "name_en": "Quyichirchiq District",
-          "lat": 40.9167,
-          "lon": 68.9667
+          "soato": "1730226",
+          "type": "tuman",
+          "name": {
+            "uz": "Soʻx tumani",
+            "uz_cyrl": "Сўх тумани",
+            "ru": "Сохский район",
+            "en": "Sox District"
+          }
         },
         {
-          "name_uz": "Toshkent tumani",
-          "name_uzk": "Тошкент тумани",
-          "name_ru": "Ташкентский район",
-          "name_en": "Tashkent District",
-          "lat": 41.45,
-          "lon": 69.2167
+          "soato": "1730227",
+          "type": "tuman",
+          "name": {
+            "uz": "Toshloq tumani",
+            "uz_cyrl": "Тошлоқ тумани",
+            "ru": "Ташлакский район",
+            "en": "Toshloq District"
+          }
         },
         {
-          "name_uz": "Oqqo'rg'on tumani",
-          "name_uzk": "Оққўрғон тумани",
-          "name_ru": "Аккурганский район",
-          "name_en": "Oqqoʻrgʻon District",
-          "lat": 40.95,
-          "lon": 69.2333
+          "soato": "1730230",
+          "type": "tuman",
+          "name": {
+            "uz": "Oʻzbekiston tumani",
+            "uz_cyrl": "Ўзбекистон тумани",
+            "ru": "Узбекистанский район",
+            "en": "Ozbekiston District"
+          }
         },
         {
-          "name_uz": "Yuqorichirchiq tumani",
-          "name_uzk": "Юқоричирчиқ тумани",
-          "name_ru": "Юкоричирчикский район",
-          "name_en": "Yuqorichirchiq District",
-          "lat": 41.2833,
-          "lon": 69.5167
+          "soato": "1730233",
+          "type": "tuman",
+          "name": {
+            "uz": "Fargʻona tumani",
+            "uz_cyrl": "Фарғона тумани",
+            "ru": "Ферганский район",
+            "en": "Fargona District"
+          }
         },
         {
-          "name_uz": "Zangiota tumani",
-          "name_uzk": "Зангиота тумани",
-          "name_ru": "Зангиатинский район",
-          "name_en": "Zangiota District",
-          "lat": 41.2,
-          "lon": 69.1667
+          "soato": "1730236",
+          "type": "tuman",
+          "name": {
+            "uz": "Dangʻara tumani",
+            "uz_cyrl": "Данғара тумани",
+            "ru": "Дангаринский район",
+            "en": "Dangara District"
+          }
         },
         {
-          "name_uz": "Ohangaron tumani",
-          "name_uzk": "Оҳангарон тумани",
-          "name_ru": "Ахангаранский район",
-          "name_en": "Ohangaron District",
-          "lat": 41.0032,
-          "lon": 69.996
+          "soato": "1730238",
+          "type": "tuman",
+          "name": {
+            "uz": "Furqat tumani",
+            "uz_cyrl": "Фурқат тумани",
+            "ru": "Фуркатский район",
+            "en": "Furqat District"
+          }
         },
         {
-          "name_uz": "Yangiyo'l tumani",
-          "name_uzk": "Янгийўл тумани",
-          "name_ru": "Янгиюльский район",
-          "name_en": "Yangiyo'l District",
-          "lat": 41.1193,
-          "lon": 69.0158
+          "soato": "1730242",
+          "type": "tuman",
+          "name": {
+            "uz": "Yozyovon tumani",
+            "uz_cyrl": "Ёзёвон тумани",
+            "ru": "Язъяванский район",
+            "en": "Yozyovon District"
+          }
         },
         {
-          "name_uz": "Angren shahri",
-          "name_uzk": "Ангрен шаҳри",
-          "name_ru": "город Ангрен",
-          "name_en": "Angren City",
-          "lat": 41.0167,
-          "lon": 70.1436
+          "soato": "1730401",
+          "type": "shahar",
+          "name": {
+            "uz": "Fargʻona shahri",
+            "uz_cyrl": "Фарғона шаҳри",
+            "ru": "город Фергана",
+            "en": "Fergana City"
+          }
         },
         {
-          "name_uz": "Olmaliq shahri",
-          "name_uzk": "Олмалиқ шаҳри",
-          "name_ru": "город Алмалык",
-          "name_en": "Olmaliq City",
-          "lat": 40.8453,
-          "lon": 69.6011
+          "soato": "1730405",
+          "type": "shahar",
+          "name": {
+            "uz": "Qoʻqon shahri",
+            "uz_cyrl": "Қўқон шаҳри",
+            "ru": "город Коканд",
+            "en": "Kokand City"
+          }
         },
         {
-          "name_uz": "Bekobod shahri",
-          "name_uzk": "Бекобод шаҳри",
-          "name_ru": "город Бекабад",
-          "name_en": "Bekobod City",
-          "lat": 40.2208,
-          "lon": 69.2161
+          "soato": "1730408",
+          "type": "shahar",
+          "name": {
+            "uz": "Quvasoy shahri",
+            "uz_cyrl": "Қувасой шаҳри",
+            "ru": "город Кувасай",
+            "en": "Quvasoy City"
+          }
         },
         {
-          "name_uz": "Chirchiq shahri",
-          "name_uzk": "Чирчиқ шаҳри",
-          "name_ru": "город Чирчик",
-          "name_en": "Chirchiq City",
-          "lat": 41.4689,
-          "lon": 69.5822
-        },
-        {
-          "name_uz": "Nurafshon shahri",
-          "name_uzk": "Нурафшон шаҳри",
-          "name_ru": "город Нурафшан",
-          "name_en": "Nurafshon City",
-          "lat": 41.0428,
-          "lon": 69.3558
-        },
-        {
-          "name_uz": "Ohangaron shahri",
-          "name_uzk": "Оҳангарон шаҳри",
-          "name_ru": "город Ахангаран",
-          "name_en": "Ohangaron City",
-          "lat": 40.904,
-          "lon": 69.644
-        },
-        {
-          "name_uz": "Yangiyo'l shahri",
-          "name_uzk": "Янгийўл шаҳри",
-          "name_ru": "город Янгиюль",
-          "name_en": "Yangiyo'l City",
-          "lat": 41.1162,
-          "lon": 69.055
+          "soato": "1730412",
+          "type": "shahar",
+          "name": {
+            "uz": "Margʻilon shahri",
+            "uz_cyrl": "Марғилон шаҳри",
+            "ru": "город Маргилан",
+            "en": "Margilan City"
+          }
         }
-      ],
-      "lat": 41.0428,
-      "lon": 69.3558
+      ]
     },
-    "republic_of_karakalpakstan": {
-      "name_uz": "Qoraqalpog'iston Respublikasi",
-      "name_uzk": "Қорақалпоғистон Республикаси",
-      "name_ru": "Республика Каракалпакстан",
-      "name_en": "Republic of Karakalpakstan",
+    {
+      "soato": "1733",
+      "iso": "UZ-XO",
+      "type": "viloyat",
+      "name": {
+        "uz": "Xorazm viloyati",
+        "uz_cyrl": "Хоразм вилояти",
+        "ru": "Хорезмская область",
+        "en": "Khorezm Region"
+      },
       "districts": [
         {
-          "name_uz": "Amudaryo tumani",
-          "name_uzk": "Амударё тумани",
-          "name_ru": "Амударьинский район",
-          "name_en": "Amudaryo District",
-          "lat": 42.1667,
-          "lon": 60.1167
+          "soato": "1733204",
+          "type": "tuman",
+          "name": {
+            "uz": "Bogʻot tumani",
+            "uz_cyrl": "Боғот тумани",
+            "ru": "Багатский район",
+            "en": "Bogot District"
+          }
         },
         {
-          "name_uz": "Beruniy tumani",
-          "name_uzk": "Беруний тумани",
-          "name_ru": "Берунийский район",
-          "name_en": "Beruniy District",
-          "lat": 41.6833,
-          "lon": 60.75
+          "soato": "1733208",
+          "type": "tuman",
+          "name": {
+            "uz": "Gurlan tumani",
+            "uz_cyrl": "Гурлан тумани",
+            "ru": "Гурленский район",
+            "en": "Gurlan District"
+          }
         },
         {
-          "name_uz": "Chimboy tumani",
-          "name_uzk": "Чимбой тумани",
-          "name_ru": "Чимбайский район",
-          "name_en": "Chimboy District",
-          "lat": 42.9333,
-          "lon": 59.7833
+          "soato": "1733212",
+          "type": "tuman",
+          "name": {
+            "uz": "Qoʻshkoʻpir tumani",
+            "uz_cyrl": "Қўшкўпир тумани",
+            "ru": "Кошкупырский район",
+            "en": "Qoshkopir District"
+          }
         },
         {
-          "name_uz": "Ellikqal'a tumani",
-          "name_uzk": "Элликқалъа тумани",
-          "name_ru": "Элликкалинский район",
-          "name_en": "Ellikqalʼa District",
-          "lat": 41.9,
-          "lon": 60.9167
+          "soato": "1733217",
+          "type": "tuman",
+          "name": {
+            "uz": "Urganch tumani",
+            "uz_cyrl": "Урганч тумани",
+            "ru": "Ургенчский район",
+            "en": "Urganch District"
+          }
         },
         {
-          "name_uz": "Kegeyli tumani",
-          "name_uzk": "Кегейли тумани",
-          "name_ru": "Кегейлийский район",
-          "name_en": "Kegeyli District",
-          "lat": 42.7778,
-          "lon": 59.6139
+          "soato": "1733220",
+          "type": "tuman",
+          "name": {
+            "uz": "Hazorasp tumani",
+            "uz_cyrl": "Ҳазорасп тумани",
+            "ru": "Хазараспский район",
+            "en": "Hazorasp District"
+          }
         },
         {
-          "name_uz": "Mo'ynoq tumani",
-          "name_uzk": "Мўйноқ тумани",
-          "name_ru": "Муйнакский район",
-          "name_en": "Moʻynoq District",
-          "lat": 43.7656,
-          "lon": 59.0314
+          "soato": "1733221",
+          "type": "tuman",
+          "name": {
+            "uz": "Tuproqqalʼa tumani",
+            "uz_cyrl": "Тупроққалъа тумани",
+            "ru": "Тупроккалинский район",
+            "en": "Tuproqqala District"
+          }
         },
         {
-          "name_uz": "Nukus tumani",
-          "name_uzk": "Нукус тумани",
-          "name_ru": "Нукусский район",
-          "name_en": "Nukus District",
-          "lat": 42.5333,
-          "lon": 59.5333
+          "soato": "1733223",
+          "type": "tuman",
+          "name": {
+            "uz": "Xonqa tumani",
+            "uz_cyrl": "Хонқа тумани",
+            "ru": "Ханкинский район",
+            "en": "Xonqa District"
+          }
         },
         {
-          "name_uz": "Qonliko'l tumani",
-          "name_uzk": "Қонликўл тумани",
-          "name_ru": "Канликульский район",
-          "name_en": "Qonlikoʻl District",
-          "lat": 42.7833,
-          "lon": 58.8667
+          "soato": "1733226",
+          "type": "tuman",
+          "name": {
+            "uz": "Xiva tumani",
+            "uz_cyrl": "Хива тумани",
+            "ru": "Хивинский район",
+            "en": "Xiva District"
+          }
         },
         {
-          "name_uz": "Qo'ng'irot tumani",
-          "name_uzk": "Қўнғирот тумани",
-          "name_ru": "Кунградский район",
-          "name_en": "Qoʻngʻirot District",
-          "lat": 43.05,
-          "lon": 58.85
+          "soato": "1733230",
+          "type": "tuman",
+          "name": {
+            "uz": "Shovot tumani",
+            "uz_cyrl": "Шовот тумани",
+            "ru": "Шаватский район",
+            "en": "Shovot District"
+          }
         },
         {
-          "name_uz": "Qorao'zak tumani",
-          "name_uzk": "Қораўзак тумани",
-          "name_ru": "Караузякский район",
-          "name_en": "Qoraoʻzak District",
-          "lat": 42.9833,
-          "lon": 60.0167
+          "soato": "1733233",
+          "type": "tuman",
+          "name": {
+            "uz": "Yangiariq tumani",
+            "uz_cyrl": "Янгиариқ тумани",
+            "ru": "Янгиарыкский район",
+            "en": "Yangiariq District"
+          }
         },
         {
-          "name_uz": "Shumanay tumani",
-          "name_uzk": "Шуманай тумани",
-          "name_ru": "Шуманайский район",
-          "name_en": "Shumanay District",
-          "lat": 42.6,
-          "lon": 58.6333
+          "soato": "1733236",
+          "type": "tuman",
+          "name": {
+            "uz": "Yangibozor tumani",
+            "uz_cyrl": "Янгибозор тумани",
+            "ru": "Янгибазарский район",
+            "en": "Yangibozor District"
+          }
         },
         {
-          "name_uz": "Taxtako'pir tumani",
-          "name_uzk": "Тахтакўпир тумани",
-          "name_ru": "Тахтакупырский район",
-          "name_en": "Taxtakoʻpir District",
-          "lat": 43.0333,
-          "lon": 60.3
+          "soato": "1733401",
+          "type": "shahar",
+          "name": {
+            "uz": "Urganch shahri",
+            "uz_cyrl": "Урганч шаҳри",
+            "ru": "город Ургенч",
+            "en": "Urgench City"
+          }
         },
         {
-          "name_uz": "To'rtko'l tumani",
-          "name_uzk": "Тўрткўл тумани",
-          "name_ru": "Турткульский район",
-          "name_en": "Toʻrtkoʻl District",
-          "lat": 41.55,
-          "lon": 61.05
-        },
-        {
-          "name_uz": "Xo'jayli tumani",
-          "name_uzk": "Хўжайли тумани",
-          "name_ru": "Ходжейлийский район",
-          "name_en": "Xoʻjayli District",
-          "lat": 42.4081,
-          "lon": 59.4319
-        },
-        {
-          "name_uz": "Taxiatosh tumani",
-          "name_uzk": "Тахиатош тумани",
-          "name_ru": "Тахиаташский район",
-          "name_en": "Taxiatosh District",
-          "lat": 42.3414,
-          "lon": 59.5594
-        },
-        {
-          "name_uz": "Bo'zatov tumani",
-          "name_uzk": "Бўзатов тумани",
-          "name_ru": "Бозатауский район",
-          "name_en": "Boʻzatov District",
-          "lat": 42.9411,
-          "lon": 59.3942
-        },
-        {
-          "name_uz": "Nukus shahri",
-          "name_uzk": "Нукус шаҳри",
-          "name_ru": "город Нукус",
-          "name_en": "Nukus City",
-          "lat": 42.4531,
-          "lon": 59.6103
+          "soato": "1733406",
+          "type": "shahar",
+          "name": {
+            "uz": "Xiva shahri",
+            "uz_cyrl": "Хива шаҳри",
+            "ru": "город Хива",
+            "en": "Khiva City"
+          }
         }
-      ],
-      "lat": 42.4531,
-      "lon": 59.6103
+      ]
     },
-    "tashkent_city": {
-      "name_uz": "Toshkent shahri",
-      "name_uzk": "Тошкент шаҳри",
-      "name_ru": "город Ташкент",
-      "name_en": "Tashkent City",
+    {
+      "soato": "1735",
+      "iso": "UZ-QR",
+      "type": "respublika",
+      "name": {
+        "uz": "Qoraqalpogʻiston Respublikasi",
+        "uz_cyrl": "Қорақалпоғистон Республикаси",
+        "ru": "Республика Каракалпакстан",
+        "en": "Republic of Karakalpakstan"
+      },
       "districts": [
         {
-          "name_uz": "Bektemir tumani",
-          "name_uzk": "Бектемир тумани",
-          "name_ru": "Бектемирский район",
-          "name_en": "Bektemir District",
-          "lat": 41.2267,
-          "lon": 69.3458
+          "soato": "1735204",
+          "type": "tuman",
+          "name": {
+            "uz": "Amudaryo tumani",
+            "uz_cyrl": "Амударё тумани",
+            "ru": "Амударьинский район",
+            "en": "Amudaryo District"
+          }
         },
         {
-          "name_uz": "Chilonzor tumani",
-          "name_uzk": "Чилонзор тумани",
-          "name_ru": "Чиланзарский район",
-          "name_en": "Chilonzor District",
-          "lat": 41.2778,
-          "lon": 69.2014
+          "soato": "1735207",
+          "type": "tuman",
+          "name": {
+            "uz": "Beruniy tumani",
+            "uz_cyrl": "Беруний тумани",
+            "ru": "Берунийский район",
+            "en": "Beruniy District"
+          }
         },
         {
-          "name_uz": "Yashnobod tumani",
-          "name_uzk": "Яшнобод тумани",
-          "name_ru": "Яшнабадский район",
-          "name_en": "Yashnobod District",
-          "lat": 41.2917,
-          "lon": 69.325
+          "soato": "1735209",
+          "type": "tuman",
+          "name": {
+            "uz": "Boʻzatov tumani",
+            "uz_cyrl": "Бўзатов тумани",
+            "ru": "Бозатауский район",
+            "en": "Bozatov District"
+          }
         },
         {
-          "name_uz": "Mirobod tumani",
-          "name_uzk": "Миробод тумани",
-          "name_ru": "Мирабадский район",
-          "name_en": "Mirobod District",
-          "lat": 41.2925,
-          "lon": 69.2775
+          "soato": "1735211",
+          "type": "tuman",
+          "name": {
+            "uz": "Qoraoʻzak tumani",
+            "uz_cyrl": "Қораўзак тумани",
+            "ru": "Караузякский район",
+            "en": "Qoraozak District"
+          }
         },
         {
-          "name_uz": "Mirzo Ulug'bek tumani",
-          "name_uzk": "Мирзо Улуғбек тумани",
-          "name_ru": "Мирзо-Улугбекский район",
-          "name_en": "Mirzo Ulugbek District",
-          "lat": 41.3325,
-          "lon": 69.3294
+          "soato": "1735212",
+          "type": "tuman",
+          "name": {
+            "uz": "Kegeyli tumani",
+            "uz_cyrl": "Кегейли тумани",
+            "ru": "Кегейлийский район",
+            "en": "Kegeyli District"
+          }
         },
         {
-          "name_uz": "Olmazor tumani",
-          "name_uzk": "Олмазор тумани",
-          "name_ru": "Алмазарский район",
-          "name_en": "Olmazor District",
-          "lat": 41.3503,
-          "lon": 69.2225
+          "soato": "1735215",
+          "type": "tuman",
+          "name": {
+            "uz": "Qoʻngʻirot tumani",
+            "uz_cyrl": "Қўнғирот тумани",
+            "ru": "Кунградский район",
+            "en": "Qongirot District"
+          }
         },
         {
-          "name_uz": "Sergeli tumani",
-          "name_uzk": "Сергели тумани",
-          "name_ru": "Сергелийский район",
-          "name_en": "Sergeli District",
-          "lat": 41.2178,
-          "lon": 69.2458
+          "soato": "1735218",
+          "type": "tuman",
+          "name": {
+            "uz": "Qanlikoʻl tumani",
+            "uz_cyrl": "Қанликўл тумани",
+            "ru": "Канлыкульский район",
+            "en": "Qanlikol District"
+          }
         },
         {
-          "name_uz": "Shayxontohur tumani",
-          "name_uzk": "Шайхонтоҳур тумани",
-          "name_ru": "Шайхантахурский район",
-          "name_en": "Shayxontohur District",
-          "lat": 41.3208,
-          "lon": 69.2314
+          "soato": "1735222",
+          "type": "tuman",
+          "name": {
+            "uz": "Moʻynoq tumani",
+            "uz_cyrl": "Мўйноқ тумани",
+            "ru": "Муйнакский район",
+            "en": "Moynoq District"
+          }
         },
         {
-          "name_uz": "Uchtepa tumani",
-          "name_uzk": "Учтепа тумани",
-          "name_ru": "Учтепинский район",
-          "name_en": "Uchtepa District",
-          "lat": 41.2931,
-          "lon": 69.1744
+          "soato": "1735225",
+          "type": "tuman",
+          "name": {
+            "uz": "Nukus tumani",
+            "uz_cyrl": "Нукус тумани",
+            "ru": "Нукусский район",
+            "en": "Nukus District"
+          }
         },
         {
-          "name_uz": "Yakkasaroy tumani",
-          "name_uzk": "Яккасарой тумани",
-          "name_ru": "Яккасарайский район",
-          "name_en": "Yakkasaroy District",
-          "lat": 41.2847,
-          "lon": 69.2558
+          "soato": "1735228",
+          "type": "tuman",
+          "name": {
+            "uz": "Taxiatosh tumani",
+            "uz_cyrl": "Тахиатош тумани",
+            "ru": "Тахиаташский район",
+            "en": "Taxiatosh District"
+          }
         },
         {
-          "name_uz": "Yunusobod tumani",
-          "name_uzk": "Юнусобод тумани",
-          "name_ru": "Юнусабадский район",
-          "name_en": "Yunusobod District",
-          "lat": 41.3614,
-          "lon": 69.2889
+          "soato": "1735230",
+          "type": "tuman",
+          "name": {
+            "uz": "Taxtakoʻpir tumani",
+            "uz_cyrl": "Тахтакўпир тумани",
+            "ru": "Тахтакупырский район",
+            "en": "Taxtakopir District"
+          }
         },
         {
-          "name_uz": "Yangihayot tumani",
-          "name_uzk": "Янги ҳаёт тумани",
-          "name_ru": "Янгихаётский район",
-          "name_en": "Yangihayot District",
-          "lat": 41.1964,
-          "lon": 69.2242
+          "soato": "1735233",
+          "type": "tuman",
+          "name": {
+            "uz": "Toʻrtkoʻl tumani",
+            "uz_cyrl": "Тўрткўл тумани",
+            "ru": "Турткульский район",
+            "en": "Tortkol District"
+          }
+        },
+        {
+          "soato": "1735236",
+          "type": "tuman",
+          "name": {
+            "uz": "Xoʻjayli tumani",
+            "uz_cyrl": "Хўжайли тумани",
+            "ru": "Ходжейлийский район",
+            "en": "Xojayli District"
+          }
+        },
+        {
+          "soato": "1735240",
+          "type": "tuman",
+          "name": {
+            "uz": "Chimboy tumani",
+            "uz_cyrl": "Чимбой тумани",
+            "ru": "Чимбайский район",
+            "en": "Chimboy District"
+          }
+        },
+        {
+          "soato": "1735243",
+          "type": "tuman",
+          "name": {
+            "uz": "Shumanay tumani",
+            "uz_cyrl": "Шуманай тумани",
+            "ru": "Шуманайский район",
+            "en": "Shumanay District"
+          }
+        },
+        {
+          "soato": "1735250",
+          "type": "tuman",
+          "name": {
+            "uz": "Ellikqalʼa tumani",
+            "uz_cyrl": "Элликқалъа тумани",
+            "ru": "Элликкалинский район",
+            "en": "Ellikqala District"
+          }
+        },
+        {
+          "soato": "1735401",
+          "type": "shahar",
+          "name": {
+            "uz": "Nukus shahri",
+            "uz_cyrl": "Нукус шаҳри",
+            "ru": "город Нукус",
+            "en": "Nukus City"
+          }
         }
-      ],
-      "lat": 41.2995,
-      "lon": 69.2401
+      ]
     }
-  }
+  ]
 }
